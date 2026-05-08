@@ -1,0 +1,3371 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>PRC Finals – Programming in C | Question Bank</title>
+<meta name="description" content="Complete PRC238912 Programming in C question bank with detailed 8-mark exam answers for Semester II finals.">
+<style>*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#0a0a0f;--bg2:#12121a;--card:#1a1a2e;--card-h:#1f1f35;
+--a1:#6c63ff;--a2:#00d4aa;--a3:#ff6b9d;--a4:#ffd93d;--a5:#4ecdc4;--a6:#a78bfa;
+--t1:#e8e8f0;--t2:#9090a8;--t3:#5a5a72;--bdr:#2a2a3e;--r:16px}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--t1);line-height:1.7;overflow-x:hidden}
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--a1);border-radius:4px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(108,99,255,.15),transparent 70%);top:-200px;left:-100px;animation:fl 8s ease-in-out infinite}
+.hero::after{content:'';position:absolute;width:500px;height:500px;background:radial-gradient(circle,rgba(0,212,170,.1),transparent 70%);bottom:-150px;right:-100px;animation:fl 10s ease-in-out infinite reverse}
+@keyframes fl{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(30px,-40px) scale(1.1)}}
+@keyframes fu{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 20px;background:rgba(108,99,255,.1);border:1px solid rgba(108,99,255,.3);border-radius:50px;font-size:.85rem;font-weight:500;color:var(--a1);margin-bottom:2rem;animation:fu .6s}
+.hero h1{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:900;line-height:1.1;margin-bottom:1.5rem;animation:fu .8s}
+.grad{background:linear-gradient(135deg,var(--a1),var(--a2),var(--a3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{font-size:1.15rem;color:var(--t2);max-width:600px;margin-bottom:2.5rem;animation:fu 1s}
+.stats{display:flex;gap:3rem;animation:fu 1.2s;flex-wrap:wrap;justify-content:center}
+.stat-n{font-size:2rem;font-weight:800;background:linear-gradient(135deg,var(--a1),var(--a2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-l{font-size:.8rem;color:var(--t3);text-transform:uppercase;letter-spacing:1px}
+nav.nb{position:sticky;top:0;z-index:100;background:rgba(10,10,15,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--bdr);padding:0 2rem}
+.ni{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:.75rem;overflow-x:auto;padding:1rem 0;scrollbar-width:none}
+.ni::-webkit-scrollbar{display:none}
+.nb-btn{flex-shrink:0;padding:10px 20px;border:1px solid var(--bdr);border-radius:50px;background:0 0;color:var(--t2);font-family:inherit;font-size:.85rem;font-weight:500;cursor:pointer;transition:all .3s;white-space:nowrap}
+.nb-btn:hover,.nb-btn.on{background:var(--a1);color:#fff;border-color:var(--a1);box-shadow:0 0 20px rgba(108,99,255,.3)}
+.main{max-width:1000px;margin:0 auto;padding:2rem}
+.us{margin-bottom:3rem}
+.uh{display:flex;align-items:center;gap:1rem;margin-bottom:2rem;padding-bottom:1rem;border-bottom:2px solid var(--bdr);flex-wrap:wrap}
+.ui{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-weight:800;flex-shrink:0}
+.uh h2{font-size:1.4rem;font-weight:700}
+.qc{margin-left:auto;padding:4px 14px;border-radius:50px;font-size:.75rem;font-weight:600;background:rgba(108,99,255,.1);color:var(--a1);border:1px solid rgba(108,99,255,.2)}
+.qa{background:var(--card);border:1px solid var(--bdr);border-radius:var(--r);margin-bottom:1rem;overflow:hidden;transition:all .3s}
+.qa:hover{border-color:rgba(108,99,255,.3);box-shadow:0 0 30px rgba(108,99,255,.06)}
+.qq{display:flex;align-items:flex-start;gap:1rem;padding:1.25rem 1.5rem;cursor:pointer;user-select:none;transition:background .2s}
+.qq:hover{background:var(--card-h)}
+.qn{flex-shrink:0;width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700}
+.qq p{flex:1;font-size:.95rem;font-weight:500;line-height:1.6}
+.qt{flex-shrink:0;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(108,99,255,.08);color:var(--a1);font-size:1.2rem;transition:transform .3s;margin-top:2px}
+.qa.open .qt{transform:rotate(45deg)}
+.qans{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.4,0,.2,1)}
+.qa.open .qans{max-height:8000px}
+.qai{padding:0 1.5rem 1.5rem;border-top:1px solid var(--bdr);margin:0 1rem;padding-top:1.25rem}
+.qai h4{font-size:.7rem;text-transform:uppercase;letter-spacing:2px;color:var(--a2);margin-bottom:.75rem;display:flex;align-items:center;gap:8px}
+.qai h4::after{content:'';flex:1;height:1px;background:var(--bdr)}
+.marks{font-size:.65rem;padding:3px 10px;background:rgba(255,217,61,.1);color:var(--a4);border:1px solid rgba(255,217,61,.2);border-radius:50px;font-weight:600;letter-spacing:1px}
+.qai p,.qai li{font-size:.88rem;color:var(--t2);line-height:1.9}
+.qai ul,.qai ol{padding-left:1.25rem;margin:.75rem 0}
+.qai li{margin-bottom:.4rem}
+.qai strong{color:var(--t1);font-weight:600}
+.qai .def{background:rgba(108,99,255,.06);border-left:3px solid var(--a1);padding:.75rem 1rem;border-radius:0 8px 8px 0;margin:.75rem 0;font-size:.88rem;color:var(--t2)}
+.qai pre{background:#0d0d17;border:1px solid var(--bdr);border-radius:10px;padding:1.25rem;overflow-x:auto;margin:.75rem 0;font-family:'Cascadia Code','Fira Code',Consolas,monospace;font-size:.8rem;line-height:1.7;color:#c8d6e5;white-space:pre-wrap;word-wrap:break-word}
+.qai .out{background:rgba(0,212,170,.06);border:1px solid rgba(0,212,170,.2);border-radius:10px;padding:.75rem 1rem;margin:.5rem 0;font-family:'Cascadia Code',Consolas,monospace;font-size:.8rem;color:var(--a2)}
+.qai .out::before{content:'▸ Output';display:block;font-size:.65rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:.4rem;opacity:.7}
+.qai .note{background:rgba(255,107,157,.06);border:1px solid rgba(255,107,157,.15);border-radius:10px;padding:.75rem 1rem;margin:.75rem 0;font-size:.82rem;color:var(--a3)}
+.qai .note::before{content:'📝 Note: ';font-weight:600}
+.qai table{width:100%;border-collapse:collapse;margin:.75rem 0;font-size:.82rem}
+.qai th,.qai td{padding:8px 12px;border:1px solid var(--bdr);text-align:left}
+.qai th{background:rgba(108,99,255,.08);color:var(--a1);font-weight:600}
+.qai td{color:var(--t2)}
+.sw{max-width:1000px;margin:0 auto 1.5rem;padding:0 2rem}
+.sc{position:relative}
+.si{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:var(--t3);font-size:1.1rem}
+.sb{width:100%;padding:14px 20px 14px 50px;background:var(--card);border:1px solid var(--bdr);border-radius:50px;color:var(--t1);font-family:inherit;font-size:.95rem;outline:0;transition:border-color .3s}
+.sb:focus{border-color:var(--a1);box-shadow:0 0 20px rgba(108,99,255,.15)}
+.tb{display:flex;justify-content:flex-end;gap:.75rem;max-width:1000px;margin:0 auto 1rem;padding:0 2rem}
+.tb button{padding:8px 18px;border:1px solid var(--bdr);border-radius:8px;background:var(--card);color:var(--t2);font-family:inherit;font-size:.8rem;cursor:pointer;transition:all .3s}
+.tb button:hover{background:var(--a1);color:#fff;border-color:var(--a1)}
+.nr{text-align:center;padding:4rem 2rem;color:var(--t3);font-size:1.1rem;display:none}
+footer{text-align:center;padding:3rem 2rem;border-top:1px solid var(--bdr);margin-top:4rem;color:var(--t3);font-size:.85rem}
+@media(max-width:768px){
+.stats{gap:1.5rem}.qq{padding:1rem;gap:.75rem}.qai{padding:0 1rem 1rem;margin:0 .5rem}
+.uh{flex-direction:column;align-items:flex-start;gap:.5rem}.qc{margin-left:0}
+.hero h1{font-size:2.2rem}.hero p{font-size:1rem}
+}
+</style></head><body>
+<section class="hero">
+<div class="hero-badge">📚 Final Exam Prep 2026</div>
+<h1>Programming in <span class="grad">C</span></h1>
+<p>Complete question bank with detailed 8-mark answers, code examples, and outputs. Ready for your finals!</p>
+<div class="stats">
+<div style="text-align:center"><div class="stat-n">101</div><div class="stat-l">Questions</div></div>
+<div style="text-align:center"><div class="stat-n">6</div><div class="stat-l">Units</div></div>
+<div style="text-align:center"><div class="stat-n">91</div><div class="stat-l">Programs</div></div>
+<div style="text-align:center"><div class="stat-n">8</div><div class="stat-l">Mark Format</div></div>
+</div></section>
+<nav class="nb"><div class="ni"><button class="nb-btn on" data-target="all">📚 All Units</button><button class="nb-btn" data-target="codes">💻 Code Bank</button><button class="nb-btn" data-target="co1">CO1</button><button class="nb-btn" data-target="co2">CO2</button><button class="nb-btn" data-target="co3">CO3</button><button class="nb-btn" data-target="co4">CO4</button><button class="nb-btn" data-target="co5">CO5</button><button class="nb-btn" data-target="co6">CO6</button></div></nav>
+<div class="sw"><div class="sc"><span class="si">🔍</span>
+<input type="text" id="searchBox" class="sb" placeholder="Search questions, topics, or keywords..."></div></div>
+<div class="tb"><button id="expandAll">📖 Expand All</button><button id="collapseAll">📕 Collapse All</button></div>
+<main class="main"><section class="us unit-sec" id="co1">
+  <div class="uh"><div class="ui" style="background:#6c63ff22;color:#6c63ff">1</div>
+  <h2>CO1 – Algorithms & C Fundamentals</h2><span class="qc">15 Questions</span></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">1</span>
+    <p>Define algorithm. Write any two properties of a good algorithm</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Algorithm</strong> is a step-by-step, finite set of well-defined instructions to solve a specific problem or perform a computation.</div>
+<p><strong>Properties of a good algorithm:</strong></p>
+<ol>
+<li><strong>Finiteness:</strong> An algorithm must terminate after a finite number of steps. It should not run into an infinite loop.</li>
+<li><strong>Definiteness:</strong> Each step must be precisely and unambiguously defined. There should be no confusion about what to do at any step.</li>
+<li><strong>Input:</strong> An algorithm should have zero or more well-defined inputs.</li>
+<li><strong>Output:</strong> It must produce at least one output/result.</li>
+<li><strong>Effectiveness:</strong> Every step must be basic enough to be carried out in a finite amount of time.</li>
+</ol></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">2</span>
+    <p>Write an algorithm and draw a flowchart for checking whether the given number is even or odd</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>Algorithm:</strong></p>
+<ol>
+<li>Start</li>
+<li>Read the number <strong>num</strong></li>
+<li>If num % 2 == 0, then print "Number is Even"</li>
+<li>Else print "Number is Odd"</li>
+<li>Stop</li>
+</ol>
+<p><strong>C Program:</strong></p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    if(num % 2 == 0)
+        printf("%d is Even", num);
+    else
+        printf("%d is Odd", num);
+}</pre>
+<div class="out">Enter a number: 7<br>7 is Odd</div>
+<div class="note">The modulus operator (%) returns the remainder. If remainder is 0 when divided by 2, the number is even.</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">3</span>
+    <p>Draw and explain Basic structure of C programming</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p>A C program consists of the following sections:</p>
+<ol>
+<li><strong>Documentation Section:</strong> Comments describing the program name, author, and purpose. <code>/* ... */</code></li>
+<li><strong>Link Section:</strong> Header file inclusions using <code>#include</code> directives (e.g., <code>#include &lt;stdio.h&gt;</code>)</li>
+<li><strong>Definition Section:</strong> Symbolic constants using <code>#define</code></li>
+<li><strong>Global Declaration Section:</strong> Global variables accessible by all functions</li>
+<li><strong>main() Function:</strong> Every C program must have one main() function containing:
+  <ul><li><strong>Declaration part:</strong> Variable declarations</li>
+  <li><strong>Executable part:</strong> Statements and expressions</li></ul></li>
+<li><strong>Sub-program Section:</strong> User-defined functions called from main()</li>
+</ol>
+<pre>/* Documentation Section */
+#include &lt;stdio.h&gt;     // Link Section
+#define PI 3.14         // Definition Section
+int global_var;         // Global Declaration
+
+int main()              // Main Function
+{
+    int a;              // Declaration Part
+    printf("Hello");    // Executable Part
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">4</span>
+    <p>Define flowchart. Draw any four symbols of flowchart with its meaning</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Flowchart</strong> is a diagrammatic/graphical representation of an algorithm. It uses standard symbols to show the sequence of steps in a process.</div>
+<p><strong>Four symbols of Flowchart:</strong></p>
+<table><tr><th>Symbol</th><th>Name</th><th>Meaning</th></tr>
+<tr><td>Oval/Ellipse</td><td>Terminal</td><td>Represents Start/Stop of the program</td></tr>
+<tr><td>Parallelogram</td><td>Input/Output</td><td>Represents reading input or displaying output</td></tr>
+<tr><td>Rectangle</td><td>Process</td><td>Represents computation or processing steps</td></tr>
+<tr><td>Diamond</td><td>Decision</td><td>Represents a condition (Yes/No or True/False)</td></tr>
+</table>
+<p><strong>Advantages of Flowchart:</strong></p>
+<ul><li>Easy to understand and communicate</li><li>Helps in debugging and analysis</li></ul></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">5</span>
+    <p>State any 2 advantages of flowchart</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>Advantages of Flowchart:</strong></p>
+<ol>
+<li><strong>Easy Communication:</strong> Flowcharts are a pictorial representation, making them easier to understand than algorithms written in text. Even non-programmers can understand the logic.</li>
+<li><strong>Effective Analysis:</strong> A flowchart helps in analyzing and finding solutions to complex problems by breaking them into simpler steps visually.</li>
+<li><strong>Proper Documentation:</strong> Flowcharts serve as good program documentation for future reference and maintenance.</li>
+<li><strong>Efficient Coding:</strong> Once a flowchart is drawn, writing the actual program becomes straightforward as the logic is already planned.</li>
+</ol></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">6</span>
+    <p>Define Comments. Explain types of Comments with example program</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Comments</strong> are non-executable statements in a C program used to provide explanations about the code. They are ignored by the compiler.</div>
+<p><strong>Types of Comments:</strong></p>
+<p><strong>1. Single-line Comment:</strong> Starts with <code>//</code>. Everything after // on that line is treated as a comment.</p>
+<p><strong>2. Multi-line Comment:</strong> Enclosed between <code>/*</code> and <code>*/</code>. Can span multiple lines.</p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    // This is a single-line comment
+    printf("Hello World");
+
+    /* This is a
+       multi-line comment
+       spanning 3 lines */
+    printf("Welcome to C");
+}</pre>
+<div class="out">Hello World<br>Welcome to C</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">7</span>
+    <p>Write use and syntax of printf() and scanf() function</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>printf() Function:</strong></p>
+<div class="def">printf() is used to display/print output on the screen. It is defined in <code>&lt;stdio.h&gt;</code>.</div>
+<p><strong>Syntax:</strong> <code>printf("format string", variable1, variable2, ...);</code></p>
+<p><strong>scanf() Function:</strong></p>
+<div class="def">scanf() is used to read/accept input from the keyboard. It is defined in <code>&lt;stdio.h&gt;</code>.</div>
+<p><strong>Syntax:</strong> <code>scanf("format string", &amp;variable1, &amp;variable2, ...);</code></p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int age;
+    float salary;
+    printf("Enter age and salary: ");  // Output
+    scanf("%d %f", &amp;age, &amp;salary);     // Input
+    printf("Age = %d, Salary = %.2f", age, salary);
+}</pre>
+<table><tr><th>Specifier</th><th>Data Type</th></tr>
+<tr><td>%d</td><td>int</td></tr>
+<tr><td>%f</td><td>float</td></tr>
+<tr><td>%c</td><td>char</td></tr>
+<tr><td>%s</td><td>string</td></tr></table></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">8</span>
+    <p>Using a suitable flowchart, Explain process of executing C program</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>Steps to execute a C program:</strong></p>
+<ol>
+<li><strong>Creating/Editing:</strong> Write the source code in a text editor and save with <code>.c</code> extension (e.g., program.c)</li>
+<li><strong>Preprocessing:</strong> The preprocessor handles directives like <code>#include</code> and <code>#define</code>, expanding headers and macros</li>
+<li><strong>Compiling:</strong> The compiler converts the C source code into object code (machine code). Syntax errors are detected here.</li>
+<li><strong>Linking:</strong> The linker combines the object code with library functions (like printf, scanf) to create an executable file (.exe)</li>
+<li><strong>Loading:</strong> The loader places the executable program into memory for execution</li>
+<li><strong>Executing:</strong> The CPU executes the program and produces the output. Runtime errors are detected here.</li>
+</ol>
+<div class="note">If errors are found during compilation, we go back to step 1 to fix them. The cycle repeats until the program is error-free.</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">9</span>
+    <p>Define Identifier? Enlist any 3 rules for writing an identifier.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Identifier</strong> is a name given to program elements such as variables, functions, arrays, structures, etc. It helps to identify and refer to them in the program.</div>
+<p><strong>Rules for writing an Identifier:</strong></p>
+<ol>
+<li>First character must be an <strong>alphabet (a-z, A-Z) or underscore (_)</strong>. It cannot start with a digit.</li>
+<li>Must consist of only <strong>letters, digits, or underscores</strong>. No special characters like @, $, % are allowed.</li>
+<li><strong>Cannot be a keyword</strong> (reserved word). e.g., int, float, return cannot be used as identifiers.</li>
+<li>C is <strong>case-sensitive</strong>: <code>Total</code>, <code>total</code>, and <code>TOTAL</code> are three different identifiers.</li>
+<li>Should <strong>not contain white spaces</strong>.</li>
+</ol>
+<table><tr><th>Valid</th><th>Invalid</th><th>Reason</th></tr>
+<tr><td>age</td><td>2name</td><td>Starts with digit</td></tr>
+<tr><td>_temp</td><td>my var</td><td>Contains space</td></tr>
+<tr><td>count1</td><td>int</td><td>Keyword</td></tr></table></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">10</span>
+    <p>Enlist any 4 types of format specifiers in C with example program</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Format Specifiers</strong> are used in printf() and scanf() to define the type of data to be printed or read.</div>
+<table><tr><th>Specifier</th><th>Data Type</th><th>Description</th></tr>
+<tr><td>%d</td><td>int</td><td>Signed integer</td></tr>
+<tr><td>%f</td><td>float</td><td>Floating point number</td></tr>
+<tr><td>%c</td><td>char</td><td>Single character</td></tr>
+<tr><td>%s</td><td>char[]</td><td>String (array of characters)</td></tr>
+<tr><td>%lf</td><td>double</td><td>Double precision float</td></tr>
+<tr><td>%u</td><td>unsigned int</td><td>Unsigned integer</td></tr></table>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 10;
+    float b = 3.14;
+    char c = 'A';
+    char name[] = "Daksh";
+    printf("Integer: %d\n", a);
+    printf("Float: %f\n", b);
+    printf("Character: %c\n", c);
+    printf("String: %s\n", name);
+}</pre>
+<div class="out">Integer: 10<br>Float: 3.140000<br>Character: A<br>String: Daksh</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">11</span>
+    <p>Define Variable. Write any four rules for variable declaration and give any two examples of valid variable declaration</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Variable</strong> is a named memory location that stores a data value which can change during program execution.</div>
+<p><strong>Rules for Variable Declaration:</strong></p>
+<ol>
+<li>Variable name must <strong>begin with a letter or underscore</strong></li>
+<li>It can contain <strong>letters, digits, and underscores</strong> only</li>
+<li>Variable name should <strong>not be a keyword</strong></li>
+<li><strong>No white spaces</strong> allowed in variable names</li>
+<li>C is <strong>case-sensitive</strong>: sum and Sum are different variables</li>
+</ol>
+<p><strong>Syntax:</strong> <code>datatype variable_name = value;</code></p>
+<p><strong>Examples of valid declarations:</strong></p>
+<pre>int age = 21;
+float salary = 50000.50;
+char grade = 'A';
+int i, j, k;              // Multiple variables
+double pi = 3.14159;</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">12</span>
+    <p>Write an algorithm and draw a flowchart to find maximum number out of three numbers</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>Algorithm:</strong></p>
+<ol>
+<li>Start</li>
+<li>Read three numbers a, b, c</li>
+<li>If a &gt; b AND a &gt; c, then print "a is maximum"</li>
+<li>Else if b &gt; a AND b &gt; c, then print "b is maximum"</li>
+<li>Else print "c is maximum"</li>
+<li>Stop</li>
+</ol>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a, b, c;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &amp;a, &amp;b, &amp;c);
+    if(a &gt; b &amp;&amp; a &gt; c)
+        printf("%d is the largest", a);
+    else if(b &gt; a &amp;&amp; b &gt; c)
+        printf("%d is the largest", b);
+    else
+        printf("%d is the largest", c);
+}</pre>
+<div class="out">Enter three numbers: 10 25 15<br>25 is the largest</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">13</span>
+    <p>Write an algorithm and draw a flowchart for finding square of number</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>Algorithm:</strong></p>
+<ol>
+<li>Start</li>
+<li>Read a number <strong>num</strong></li>
+<li>Calculate square = num × num</li>
+<li>Print square</li>
+<li>Stop</li>
+</ol>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, square;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    square = num * num;
+    printf("Square of %d = %d", num, square);
+}</pre>
+<div class="out">Enter a number: 5<br>Square of 5 = 25</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">14</span>
+    <p>Write the use of #include<stdio.h> header file</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><code>#include &lt;stdio.h&gt;</code> is a preprocessor directive that tells the compiler to include the <strong>Standard Input/Output</strong> header file before compilation.</div>
+<p><strong>Uses:</strong></p>
+<ul>
+<li>It provides declarations for <strong>printf()</strong> — to display output on screen</li>
+<li>It provides declarations for <strong>scanf()</strong> — to read input from keyboard</li>
+<li>Other I/O functions: gets(), puts(), getchar(), putchar(), fopen(), fclose(), etc.</li>
+</ul>
+<div class="note">Without this header file, the compiler will not recognize printf() and scanf() functions, leading to compilation errors.</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#6c63ff1a;color:#6c63ff">15</span>
+    <p>Write the use of const keyword</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def">The <code>const</code> keyword is used to declare a variable whose value <strong>cannot be changed</strong> after initialization. It makes the variable read-only.</div>
+<p><strong>Syntax:</strong> <code>const datatype variable_name = value;</code></p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    const float PI = 3.14159;
+    const int MAX = 100;
+    printf("PI = %f\n", PI);
+    printf("MAX = %d\n", MAX);
+    // PI = 3.14;  // ERROR! Cannot modify a const variable
+}</pre>
+<div class="out">PI = 3.141590<br>MAX = 100</div>
+<p><strong>Advantages:</strong></p>
+<ul><li>Prevents accidental modification of important values</li>
+<li>Improves code readability and maintainability</li>
+<li>Compiler can optimize const variables</li></ul></div></div></div></section><section class="us unit-sec" id="co2">
+  <div class="uh"><div class="ui" style="background:#00d4aa22;color:#00d4aa">2</div>
+  <h2>CO2 – Operators & Expressions</h2><span class="qc">16 Questions</span></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">1</span>
+    <p>Explain implicit and explicit typecasting with example programs.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Typecasting</strong> is the process of converting one data type to another in C.</div>
+<p><strong>1. Implicit Typecasting (Automatic):</strong> Done automatically by the compiler when a lower data type is assigned to a higher data type. No data loss occurs.</p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 10;
+    float b;
+    b = a;  // int automatically converted to float
+    printf("b = %f", b);  // Output: b = 10.000000
+}</pre>
+<p><strong>2. Explicit Typecasting (Manual):</strong> Done by the programmer using the cast operator. Used when converting higher to lower data type.</p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 15, b = 2;
+    float div;
+    div = (float)a / b;  // Explicit cast to float
+    printf("Result = %f", div);  // Output: 7.500000
+}</pre>
+<table><tr><th>Implicit</th><th>Explicit</th></tr>
+<tr><td>Done automatically by compiler</td><td>Done manually by programmer</td></tr>
+<tr><td>Lower to higher type</td><td>Higher to lower type</td></tr>
+<tr><td>No data loss</td><td>Possible data loss</td></tr></table></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">2</span>
+    <p>Explain logical NOT operator with example program</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def">The <strong>Logical NOT (!)</strong> operator reverses the truth value of a condition. If the condition is true, it returns false and vice versa.</div>
+<p><strong>Syntax:</strong> <code>!(expression)</code></p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 10;
+    printf("a &gt; 5 : %d\n", (a &gt; 5));     // 1 (true)
+    printf("!(a &gt; 5): %d\n", !(a &gt; 5));   // 0 (false)
+    printf("!(a &gt; 15): %d\n", !(a &gt; 15)); // 1 (true)
+}</pre>
+<div class="out">a > 5 : 1<br>!(a > 5): 0<br>!(a > 15): 1</div>
+<div class="note">In C, 0 = false and any non-zero value = true.</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">3</span>
+    <p>Write an example program for demonstrating bitwise AND operator with explanation</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Bitwise AND (&amp;)</strong> compares each bit of two numbers. The result bit is 1 only when BOTH corresponding bits are 1.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 12, b = 10;
+    printf("a &amp; b = %d", a &amp; b);
+}</pre>
+<p><strong>Explanation (bit-by-bit):</strong></p>
+<pre>  a = 12 →  1100
+  b = 10 →  1010
+  ─────────────────
+  a &amp; b  →  1000 = 8</pre>
+<div class="out">a & b = 8</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">4</span>
+    <p>Write an example program for demonstrating bitwise OR Operator with explanation</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Bitwise OR (|)</strong> compares each bit of two numbers. The result bit is 1 when ANY of the corresponding bits is 1.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 12, b = 10;
+    printf("a | b = %d", a | b);
+}</pre>
+<pre>  a = 12 →  1100
+  b = 10 →  1010
+  ─────────────────
+  a | b  →  1110 = 14</pre>
+<div class="out">a | b = 14</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">5</span>
+    <p>Write an example program for demonstrating pre increment operator</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Pre-increment (++a):</strong> First increments the value by 1, then uses the incremented value in the expression.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 5, b;
+    b = ++a;  // a becomes 6 first, then b = 6
+    printf("a = %d\n", a);  // 6
+    printf("b = %d\n", b);  // 6
+}</pre>
+<div class="out">a = 6<br>b = 6</div>
+<div class="note">In pre-increment, the variable is incremented BEFORE it is used in the expression.</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">6</span>
+    <p>Explain logical OR operator with example program</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Logical OR (||)</strong> returns true (1) if ANY one or both conditions are true. Returns false (0) only when both conditions are false.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 10, b = 5;
+    printf("%d\n", (a &gt; 5 || b &gt; 10));  // 1 (first is true)
+    printf("%d\n", (a &gt; 20 || b &gt; 10)); // 0 (both false)
+    printf("%d\n", (a &gt; 5 || b &gt; 2));   // 1 (both true)
+}</pre>
+<div class="out">1<br>0<br>1</div>
+<table><tr><th>A</th><th>B</th><th>A || B</th></tr>
+<tr><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>1</td><td>1</td></tr></table></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">7</span>
+    <p>Write syntax of conditional operator. Write a Program to print the student failed or passed using conditional operator</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Conditional (Ternary) Operator (?:)</strong> is the only operator that takes three operands. It is a shorthand for if-else.</div>
+<p><strong>Syntax:</strong> <code>condition ? expression1 : expression2;</code></p>
+<p>If condition is true, expression1 executes; otherwise expression2 executes.</p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int marks;
+    printf("Enter marks: ");
+    scanf("%d", &amp;marks);
+    (marks &gt;= 40) ? printf("Passed") : printf("Failed");
+}</pre>
+<div class="out">Enter marks: 55<br>Passed</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">8</span>
+    <p>Write syntax of typecast operator. Write a program to print the ASCII code of a user input character using explicit typecast operator</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>Syntax:</strong> <code>(new_type) expression;</code></p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    char ch;
+    printf("Enter a character: ");
+    scanf("%c", &amp;ch);
+    printf("ASCII code of '%c' = %d", ch, (int)ch);
+}</pre>
+<div class="out">Enter a character: A<br>ASCII code of 'A' = 65</div>
+<div class="note">The cast (int)ch explicitly converts char to int, displaying its ASCII value.</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">9</span>
+    <p>Write use of following operators: (1) less than equal to (2) greater than</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>1. Less than or equal to (&lt;=):</strong> Returns true (1) if left operand is less than or equal to right operand.</p>
+<p><strong>2. Greater than (&gt;):</strong> Returns true (1) if left operand is greater than right operand.</p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 10, b = 20;
+    printf("a &lt;= b : %d\n", a &lt;= b);  // 1 (true)
+    printf("a &gt; b  : %d\n", a &gt; b);    // 0 (false)
+    printf("b &gt; a  : %d\n", b &gt; a);    // 1 (true)
+}</pre>
+<div class="out">a &lt;= b : 1<br>a > b  : 0<br>b > a  : 1</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">10</span>
+    <p>Write use of comparison operator with example</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Comparison (Relational) operators</strong> compare two values and return 1 (true) or 0 (false).</div>
+<table><tr><th>Operator</th><th>Meaning</th><th>Example (a=10,b=5)</th><th>Result</th></tr>
+<tr><td>&lt;</td><td>Less than</td><td>a &lt; b</td><td>0</td></tr>
+<tr><td>&gt;</td><td>Greater than</td><td>a &gt; b</td><td>1</td></tr>
+<tr><td>&lt;=</td><td>Less or equal</td><td>a &lt;= b</td><td>0</td></tr>
+<tr><td>&gt;=</td><td>Greater or equal</td><td>a &gt;= b</td><td>1</td></tr>
+<tr><td>==</td><td>Equal to</td><td>a == b</td><td>0</td></tr>
+<tr><td>!=</td><td>Not equal</td><td>a != b</td><td>1</td></tr></table>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 10, b = 5;
+    if(a &gt; b)
+        printf("%d is greater than %d", a, b);
+}</pre>
+<div class="out">10 is greater than 5</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">11</span>
+    <p>Write an example program for demonstrating post increment operator.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Post-increment (a++):</strong> First uses the current value in the expression, then increments the value by 1.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 5, b;
+    b = a++;  // b = 5 (current value), then a becomes 6
+    printf("a = %d\n", a);  // 6
+    printf("b = %d\n", b);  // 5
+}</pre>
+<div class="out">a = 6<br>b = 5</div>
+<table><tr><th>Pre-increment (++a)</th><th>Post-increment (a++)</th></tr>
+<tr><td>Increment first, then use</td><td>Use first, then increment</td></tr>
+<tr><td>b = ++a → a=6, b=6</td><td>b = a++ → a=6, b=5</td></tr></table></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">12</span>
+    <p>Write an example program for demonstrating sizeof() operator.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>sizeof()</strong> is a compile-time unary operator that returns the size (in bytes) of a data type or variable.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 10;
+    float b = 3.14;
+    char c = 'A';
+    double d = 9.99;
+    printf("Size of int    = %lu bytes\n", sizeof(a));
+    printf("Size of float  = %lu bytes\n", sizeof(b));
+    printf("Size of char   = %lu bytes\n", sizeof(c));
+    printf("Size of double = %lu bytes\n", sizeof(d));
+}</pre>
+<div class="out">Size of int    = 4 bytes<br>Size of float  = 4 bytes<br>Size of char   = 1 bytes<br>Size of double = 8 bytes</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">13</span>
+    <p>Explain logical AND operator with example program</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Logical AND (&amp;&amp;)</strong> returns true (1) only when BOTH conditions are true. If any one condition is false, it returns false (0).</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 10, b = 20;
+    printf("%d\n", (a &gt; 5 &amp;&amp; b &gt; 15));  // 1 (both true)
+    printf("%d\n", (a &gt; 5 &amp;&amp; b &gt; 25));  // 0 (second false)
+    printf("%d\n", (a &gt; 15 &amp;&amp; b &gt; 15)); // 0 (first false)
+}</pre>
+<div class="out">1<br>0<br>0</div>
+<table><tr><th>A</th><th>B</th><th>A &amp;&amp; B</th></tr>
+<tr><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr><tr><td>1</td><td>1</td><td>1</td></tr></table></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">14</span>
+    <p>Explain Assignment operators with example</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Assignment operators</strong> are used to assign values to variables. The basic assignment operator is <code>=</code>.</div>
+<table><tr><th>Operator</th><th>Example</th><th>Equivalent</th></tr>
+<tr><td>=</td><td>a = 10</td><td>a = 10</td></tr>
+<tr><td>+=</td><td>a += 5</td><td>a = a + 5</td></tr>
+<tr><td>-=</td><td>a -= 3</td><td>a = a - 3</td></tr>
+<tr><td>*=</td><td>a *= 2</td><td>a = a * 2</td></tr>
+<tr><td>/=</td><td>a /= 4</td><td>a = a / 4</td></tr>
+<tr><td>%=</td><td>a %= 3</td><td>a = a % 3</td></tr></table>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 20;
+    a += 5;   printf("a += 5  → %d\n", a);  // 25
+    a -= 10;  printf("a -= 10 → %d\n", a);  // 15
+    a *= 2;   printf("a *= 2  → %d\n", a);  // 30
+    a /= 3;   printf("a /= 3  → %d\n", a);  // 10
+    a %= 3;   printf("a %%= 3  → %d\n", a); // 1
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">15</span>
+    <p>Explain right shift and left shift operator using example programs</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Left Shift (&lt;&lt;)</strong> shifts bits to the left, filling with 0s. Each shift multiplies by 2.</div>
+<div class="def"><strong>Right Shift (&gt;&gt;)</strong> shifts bits to the right. Each shift divides by 2.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 8;  // Binary: 1000
+    printf("a &lt;&lt; 1 = %d\n", a &lt;&lt; 1);  // 16 (10000)
+    printf("a &lt;&lt; 2 = %d\n", a &lt;&lt; 2);  // 32 (100000)
+    printf("a &gt;&gt; 1 = %d\n", a &gt;&gt; 1);  // 4  (100)
+    printf("a &gt;&gt; 2 = %d\n", a &gt;&gt; 2);  // 2  (10)
+}</pre>
+<div class="out">a &lt;&lt; 1 = 16<br>a &lt;&lt; 2 = 32<br>a >> 1 = 4<br>a >> 2 = 2</div>
+<pre>  8 = 1000
+  8 &lt;&lt; 1 = 10000 = 16  (8 × 2)
+  8 &gt;&gt; 1 = 0100  = 4   (8 / 2)</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#00d4aa1a;color:#00d4aa">16</span>
+    <p>Explain types of arithmetic operators using one example program</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Arithmetic operators</strong> perform mathematical operations on numeric operands.</div>
+<table><tr><th>Operator</th><th>Name</th><th>Example</th></tr>
+<tr><td>+</td><td>Addition</td><td>a + b</td></tr>
+<tr><td>-</td><td>Subtraction</td><td>a - b</td></tr>
+<tr><td>*</td><td>Multiplication</td><td>a * b</td></tr>
+<tr><td>/</td><td>Division</td><td>a / b</td></tr>
+<tr><td>%</td><td>Modulus (Remainder)</td><td>a % b</td></tr></table>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 25, b = 7;
+    printf("a + b = %d\n", a + b);   // 32
+    printf("a - b = %d\n", a - b);   // 18
+    printf("a * b = %d\n", a * b);   // 175
+    printf("a / b = %d\n", a / b);   // 3
+    printf("a %% b = %d\n", a % b);  // 4
+}</pre>
+<div class="out">a + b = 32<br>a - b = 18<br>a * b = 175<br>a / b = 3<br>a % b = 4</div>
+<div class="note">Integer division (/) truncates the decimal part. Modulus (%) gives the remainder.</div></div></div></div></section><section class="us unit-sec" id="co3">
+  <div class="uh"><div class="ui" style="background:#ff6b9d22;color:#ff6b9d">3</div>
+  <h2>CO3 – Control Structures</h2><span class="qc">25 Questions</span></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">1</span>
+    <p>Write the syntax of switch-case statement. Write a program using switch case: (i). To find if entered number is even or odd (ii). To find if entered number is positive or negative</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>Syntax:</strong></p>
+<pre>switch(expression)
+{
+    case value1: statements; break;
+    case value2: statements; break;
+    default: statements;
+}</pre>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    // Even or Odd
+    switch(num % 2)
+    {
+        case 0: printf("%d is Even\n", num); break;
+        case 1: printf("%d is Odd\n", num); break;
+    }
+    // Positive or Negative
+    if(num &gt; 0) printf("%d is Positive", num);
+    else if(num &lt; 0) printf("%d is Negative", num);
+    else printf("Number is Zero");
+}</pre>
+<div class="out">Enter a number: 7<br>7 is Odd<br>7 is Positive</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">2</span>
+    <p>State advantages of control structure in C</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><ol>
+<li><strong>Decision Making:</strong> Allows the program to make decisions and execute different code blocks based on conditions</li>
+<li><strong>Code Repetition:</strong> Loops allow executing a block of code multiple times without rewriting</li>
+<li><strong>Better Flow Control:</strong> Provides structured way to control program execution flow</li>
+<li><strong>Reduced Complexity:</strong> Breaks complex logic into simpler, manageable decision blocks</li>
+</ol></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">3</span>
+    <p>Explain goto statement with example program.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>goto</strong> is an unconditional jump statement that transfers control to a labeled statement in the same function.</div>
+<p><strong>Syntax:</strong> <code>goto label;</code> ... <code>label: statement;</code></p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int n = 1;
+    print:
+        printf("%d ", n);
+        n++;
+        if(n &lt;= 10)
+            goto print;
+}</pre>
+<div class="out">1 2 3 4 5 6 7 8 9 10</div>
+<div class="note">goto is generally avoided as it makes code difficult to read and maintain (spaghetti code).</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">4</span>
+    <p>Print the pattern using nested for loop: 12345 / 1234 / 123 / 12 / 1</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int i, j;
+    for(i = 5; i &gt;= 1; i--)
+    {
+        for(j = 1; j &lt;= i; j++)
+        {
+            printf("%d", j);
+        }
+        printf("\n");
+    }
+}</pre>
+<div class="out">12345<br>1234<br>123<br>12<br>1</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">5</span>
+    <p>Write 'C' Program to print square root of an entered number</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+#include &lt;math.h&gt;
+void main()
+{
+    float num, result;
+    printf("Enter a number: ");
+    scanf("%f", &amp;num);
+    result = sqrt(num);
+    printf("Square root of %.2f = %.2f", num, result);
+}</pre>
+<div class="out">Enter a number: 25<br>Square root of 25.00 = 5.00</div>
+<div class="note">Include &lt;math.h&gt; header file to use sqrt() function.</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">6</span>
+    <p>Write a 'C' program to check if user entered number is prime or not</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Prime Number:</strong> A number greater than 1 that has no divisors other than 1 and itself.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, i, flag = 0;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    for(i = 2; i &lt;= num/2; i++)
+    {
+        if(num % i == 0)
+        {
+            flag = 1;
+            break;
+        }
+    }
+    if(flag == 0 &amp;&amp; num &gt; 1)
+        printf("%d is a Prime number", num);
+    else
+        printf("%d is not a Prime number", num);
+}</pre>
+<div class="out">Enter a number: 7<br>7 is a Prime number</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">7</span>
+    <p>Write a program to check whether entered number is Armstrong or not</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Armstrong Number:</strong> A number where sum of cubes of its digits equals the number itself. (e.g., 153 = 1³ + 5³ + 3³)</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, temp, r, sum = 0;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    temp = num;
+    while(num != 0)
+    {
+        r = num % 10;
+        sum = sum + (r * r * r);
+        num = num / 10;
+    }
+    if(sum == temp)
+        printf("%d is an Armstrong number", temp);
+    else
+        printf("%d is not an Armstrong number", temp);
+}</pre>
+<div class="out">Enter a number: 153<br>153 is an Armstrong number</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">8</span>
+    <p>Write a program to check whether entered number is strong or not</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Strong Number:</strong> A number where sum of factorials of its digits equals the number. (e.g., 145 = 1! + 4! + 5! = 1+24+120 = 145)</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, temp, r, sum = 0, i;
+    long fact;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    temp = num;
+    while(num != 0)
+    {
+        r = num % 10;
+        fact = 1;
+        for(i = 1; i &lt;= r; i++)
+            fact = fact * i;
+        sum = sum + fact;
+        num = num / 10;
+    }
+    if(sum == temp)
+        printf("%d is a Strong number", temp);
+    else
+        printf("%d is not a Strong number", temp);
+}</pre>
+<div class="out">Enter a number: 145<br>145 is a Strong number</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">9</span>
+    <p>Write syntax and example of do-while loop</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>do-while</strong> is an exit-controlled loop. The body executes at least once before the condition is checked.</div>
+<pre>// Syntax
+do
+{
+    // statements
+} while(condition);
+
+// Example: Print 1 to 5
+#include &lt;stdio.h&gt;
+void main()
+{
+    int i = 1;
+    do
+    {
+        printf("%d ", i);
+        i++;
+    } while(i &lt;= 5);
+}</pre>
+<div class="out">1 2 3 4 5</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">10</span>
+    <p>Explain nested loop with example program.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Nested loop</strong> is a loop inside another loop. The inner loop completes all iterations for each iteration of the outer loop.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int i, j;
+    for(i = 1; i &lt;= 3; i++)
+    {
+        for(j = 1; j &lt;= 3; j++)
+        {
+            printf("%d ", j);
+        }
+        printf("\n");
+    }
+}</pre>
+<div class="out">1 2 3<br>1 2 3<br>1 2 3</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">11</span>
+    <p>Write syntax and example of while loop</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>while</strong> is an entry-controlled loop. The condition is checked first, then the body executes.</div>
+<pre>// Syntax
+while(condition)
+{
+    // statements
+}
+
+// Example: Print 1 to 5
+#include &lt;stdio.h&gt;
+void main()
+{
+    int i = 1;
+    while(i &lt;= 5)
+    {
+        printf("%d ", i);
+        i++;
+    }
+}</pre>
+<div class="out">1 2 3 4 5</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">12</span>
+    <p>Difference between break and continue</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><table><tr><th>Break</th><th>Continue</th></tr>
+<tr><td>Terminates the entire loop</td><td>Skips current iteration only</td></tr>
+<tr><td>Control goes to statement after loop</td><td>Control goes to next iteration</td></tr>
+<tr><td>Works with loops and switch</td><td>Works with loops only</td></tr>
+<tr><td>Syntax: break;</td><td>Syntax: continue;</td></tr></table>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int i;
+    // Break example
+    for(i=1; i&lt;=10; i++) {
+        if(i==5) break;
+        printf("%d ", i);
+    }
+    printf("\n");
+    // Continue example
+    for(i=1; i&lt;=10; i++) {
+        if(i==5) continue;
+        printf("%d ", i);
+    }
+}</pre>
+<div class="out">1 2 3 4<br>1 2 3 4 6 7 8 9 10</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">13</span>
+    <p>Print the pattern using nested for loop: 1 / 22 / 333 / 4444 / 55555</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int i, j;
+    for(i = 1; i &lt;= 5; i++)
+    {
+        for(j = 1; j &lt;= i; j++)
+        {
+            printf("%d", i);
+        }
+        printf("\n");
+    }
+}</pre>
+<div class="out">1<br>22<br>333<br>4444<br>55555</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">14</span>
+    <p>Write a 'C' program to find greatest of three numbers</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a, b, c;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &amp;a, &amp;b, &amp;c);
+    if(a &gt; b &amp;&amp; a &gt; c)
+        printf("%d is greatest", a);
+    else if(b &gt; a &amp;&amp; b &gt; c)
+        printf("%d is greatest", b);
+    else
+        printf("%d is greatest", c);
+}</pre>
+<div class="out">Enter three numbers: 10 25 15<br>25 is greatest</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">15</span>
+    <p>Write a program using else if ladder to award grade according to student total marks</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int marks;
+    printf("Enter total marks: ");
+    scanf("%d", &amp;marks);
+    if(marks &gt; 100)
+        printf("Invalid input");
+    else if(marks &gt;= 70)
+        printf("Distinction");
+    else if(marks &gt;= 60)
+        printf("First Class");
+    else if(marks &gt;= 50)
+        printf("Second Class");
+    else if(marks &gt;= 40)
+        printf("Pass Class");
+    else
+        printf("Fail");
+}</pre>
+<div class="out">Enter total marks: 75<br>Distinction</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">16</span>
+    <p>Write a 'C' program to check if the year entered is leap year or not</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Leap Year:</strong> Divisible by 4, but not by 100 — unless also divisible by 400.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int year;
+    printf("Enter a year: ");
+    scanf("%d", &amp;year);
+    if((year%4==0 &amp;&amp; year%100!=0) || year%400==0)
+        printf("%d is a Leap Year", year);
+    else
+        printf("%d is not a Leap Year", year);
+}</pre>
+<div class="out">Enter a year: 2024<br>2024 is a Leap Year</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">17</span>
+    <p>Write a program to check whether entered number is palindrome or not</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Palindrome:</strong> A number that remains the same when its digits are reversed. (e.g., 121, 1331)</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, temp, r, sum = 0;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    temp = num;
+    while(num != 0)
+    {
+        r = num % 10;
+        sum = sum * 10 + r;
+        num = num / 10;
+    }
+    if(sum == temp)
+        printf("%d is a Palindrome", temp);
+    else
+        printf("%d is not a Palindrome", temp);
+}</pre>
+<div class="out">Enter a number: 121<br>121 is a Palindrome</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">18</span>
+    <p>Write 'C' Program to count the number of digits in a given number with output.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, count = 0;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    while(num != 0)
+    {
+        num = num / 10;
+        count++;
+    }
+    printf("Number of digits = %d", count);
+}</pre>
+<div class="out">Enter a number: 12345<br>Number of digits = 5</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">19</span>
+    <p>Write syntax and example of for loop</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>// Syntax
+for(initialization; condition; updation)
+{
+    // statements
+}
+
+// Example
+#include &lt;stdio.h&gt;
+void main()
+{
+    int i;
+    for(i = 1; i &lt;= 5; i++)
+    {
+        printf("%d ", i);
+    }
+}</pre>
+<div class="out">1 2 3 4 5</div>
+<p><strong>Working:</strong> 1) Initialize → 2) Check condition → 3) Execute body → 4) Update → Repeat 2-4</p></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">20</span>
+    <p>Explain if-else with example program</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>// Syntax
+if(condition)
+{
+    // executes when condition is TRUE
+}
+else
+{
+    // executes when condition is FALSE
+}
+
+// Example
+#include &lt;stdio.h&gt;
+void main()
+{
+    int age;
+    printf("Enter age: ");
+    scanf("%d", &amp;age);
+    if(age &gt;= 18)
+        printf("Eligible to vote");
+    else
+        printf("Not eligible to vote");
+}</pre>
+<div class="out">Enter age: 20<br>Eligible to vote</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">21</span>
+    <p>Write the difference between entry and exit controlled loop</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><table><tr><th>Entry Controlled (for, while)</th><th>Exit Controlled (do-while)</th></tr>
+<tr><td>Condition checked BEFORE execution</td><td>Condition checked AFTER execution</td></tr>
+<tr><td>Body may not execute at all</td><td>Body executes at least once</td></tr>
+<tr><td>Also called pre-tested loop</td><td>Also called post-tested loop</td></tr>
+<tr><td>Examples: for, while</td><td>Example: do-while</td></tr></table></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">22</span>
+    <p>Write a program to check whether entered number is perfect number or not.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Perfect Number:</strong> A number equal to the sum of its proper divisors (excluding itself). E.g., 6 = 1+2+3</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, i, sum = 0;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    for(i = 1; i &lt; num; i++)
+    {
+        if(num % i == 0)
+            sum = sum + i;
+    }
+    if(sum == num)
+        printf("%d is a Perfect number", num);
+    else
+        printf("%d is not a Perfect number", num);
+}</pre>
+<div class="out">Enter a number: 6<br>6 is a Perfect number</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">23</span>
+    <p>Write a program to display the sum of digits of a user input number using do-while loop with output.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, sum = 0, r;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    do
+    {
+        r = num % 10;
+        sum = sum + r;
+        num = num / 10;
+    } while(num != 0);
+    printf("Sum of digits = %d", sum);
+}</pre>
+<div class="out">Enter a number: 1234<br>Sum of digits = 10</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">24</span>
+    <p>Write the syntax of switch-case statement. Write a program using switch case to calculate area of circle, triangle and rectangle</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int choice;
+    float a, b, r, area;
+    printf("1. Circle\n2. Triangle\n3. Rectangle\n");
+    printf("Enter choice: ");
+    scanf("%d", &amp;choice);
+    switch(choice)
+    {
+        case 1:
+            printf("Enter radius: ");
+            scanf("%f", &amp;r);
+            area = 3.14 * r * r;
+            printf("Area of Circle = %.2f", area);
+            break;
+        case 2:
+            printf("Enter base and height: ");
+            scanf("%f %f", &amp;a, &amp;b);
+            area = 0.5 * a * b;
+            printf("Area of Triangle = %.2f", area);
+            break;
+        case 3:
+            printf("Enter length and breadth: ");
+            scanf("%f %f", &amp;a, &amp;b);
+            area = a * b;
+            printf("Area of Rectangle = %.2f", area);
+            break;
+        default:
+            printf("Invalid choice");
+    }
+}</pre>
+<div class="out">1. Circle<br>2. Triangle<br>3. Rectangle<br>Enter choice: 1<br>Enter radius: 5<br>Area of Circle = 78.50</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">25</span>
+    <p>Write a program to find factorial of a number</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Factorial:</strong> n! = 1 × 2 × 3 × ... × n. E.g., 5! = 120</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, i;
+    long fact = 1;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    for(i = 1; i &lt;= num; i++)
+        fact = fact * i;
+    printf("Factorial of %d = %ld", num, fact);
+}</pre>
+<div class="out">Enter a number: 5<br>Factorial of 5 = 120</div></div></div></div></section><section class="us unit-sec" id="co4">
+  <div class="uh"><div class="ui" style="background:#ffd93d22;color:#ffd93d">4</div>
+  <h2>CO4 – Functions</h2><span class="qc">13 Questions</span></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">1</span>
+    <p>Explain user defined function and standard library function with example.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Standard Library Functions:</strong> Pre-defined functions provided by C (e.g., printf(), scanf(), sqrt()). They are declared in header files.</div>
+<div class="def"><strong>User Defined Functions:</strong> Functions created by the programmer to perform specific tasks.</div>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;math.h&gt;
+
+// User Defined Function
+int add(int a, int b)
+{
+    return a + b;
+}
+
+void main()
+{
+    int result = add(10, 20);          // User defined
+    printf("Sum = %d\n", result);
+    printf("Sqrt = %.2f", sqrt(25));   // Library function
+}</pre>
+<div class="out">Sum = 30<br>Sqrt = 5.00</div>
+<table><tr><th>Library Function</th><th>User Defined Function</th></tr>
+<tr><td>Pre-defined in C library</td><td>Created by programmer</td></tr>
+<tr><td>Declared in header files</td><td>Declared by user</td></tr>
+<tr><td>e.g., printf(), strlen()</td><td>e.g., add(), calculate()</td></tr></table></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">2</span>
+    <p>Explain concept of function types: (i) With return value, With arguments (ii) With arguments, no return value</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>(i) With return value, With arguments:</strong></p>
+<pre>#include &lt;stdio.h&gt;
+int add(int a, int b)  // takes args, returns value
+{
+    return a + b;
+}
+void main()
+{
+    int result = add(10, 20);
+    printf("Sum = %d", result);
+}</pre>
+<p><strong>(ii) With arguments, No return value:</strong></p>
+<pre>#include &lt;stdio.h&gt;
+void add(int a, int b)  // takes args, no return
+{
+    printf("Sum = %d", a + b);
+}
+void main()
+{
+    add(10, 20);
+}</pre>
+<div class="out">Sum = 30</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">3</span>
+    <p>Explain concept of function types: (i) No return value, No arguments (ii) With arguments, no return value</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>(i) No return, No arguments:</strong></p>
+<pre>#include &lt;stdio.h&gt;
+void greet()  // no args, no return
+{
+    printf("Hello World!\n");
+}
+void main()
+{
+    greet();
+}</pre>
+<p><strong>(ii) With arguments, No return:</strong></p>
+<pre>#include &lt;stdio.h&gt;
+void display(int n)  // takes arg, no return
+{
+    printf("Number = %d", n);
+}
+void main()
+{
+    display(25);
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">4</span>
+    <p>State the Advantages of user defined function (ANY 4 points)</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><ol>
+<li><strong>Code Reusability:</strong> Once defined, a function can be called multiple times from anywhere in the program</li>
+<li><strong>Modularity:</strong> Large programs can be divided into smaller, manageable modules</li>
+<li><strong>Easy Debugging:</strong> Errors can be isolated and fixed within individual functions</li>
+<li><strong>Readability:</strong> Functions with meaningful names make code easier to understand</li>
+<li><strong>Reduced Code Size:</strong> Avoids repetition of code by calling the same function</li>
+</ol></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">5</span>
+    <p>Explain following terms with example: 1) Formal Parameter 2) Actual parameter</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Actual Parameters:</strong> Values passed to a function during the function call.</div>
+<div class="def"><strong>Formal Parameters:</strong> Variables declared in the function definition that receive the actual values.</div>
+<pre>#include &lt;stdio.h&gt;
+void add(int x, int y)  // x, y = Formal Parameters
+{
+    printf("Sum = %d", x + y);
+}
+void main()
+{
+    int a = 10, b = 20;
+    add(a, b);  // a, b = Actual Parameters
+}</pre>
+<div class="out">Sum = 30</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">6</span>
+    <p>Write a program to find factorial of a number using recursion</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Recursion:</strong> A function that calls itself is called a recursive function.</div>
+<pre>#include &lt;stdio.h&gt;
+int factorial(int n)
+{
+    if(n == 0 || n == 1)
+        return 1;
+    else
+        return n * factorial(n - 1);
+}
+void main()
+{
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    printf("Factorial of %d = %d", num, factorial(num));
+}</pre>
+<div class="out">Enter a number: 5<br>Factorial of 5 = 120</div>
+<p><strong>Working:</strong> factorial(5) = 5 × factorial(4) = 5 × 4 × factorial(3) = ... = 5×4×3×2×1 = 120</p></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">7</span>
+    <p>Write a program to find cube of a number using function</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+int cube(int n)
+{
+    return n * n * n;
+}
+void main()
+{
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    printf("Cube of %d = %d", num, cube(num));
+}</pre>
+<div class="out">Enter a number: 4<br>Cube of 4 = 64</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">8</span>
+    <p>Write a program to scan and print the 5 array elements using function</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void readArray(int arr[], int n)
+{
+    int i;
+    printf("Enter %d elements: ", n);
+    for(i = 0; i &lt; n; i++)
+        scanf("%d", &amp;arr[i]);
+}
+void printArray(int arr[], int n)
+{
+    int i;
+    printf("Elements: ");
+    for(i = 0; i &lt; n; i++)
+        printf("%d ", arr[i]);
+}
+void main()
+{
+    int arr[5];
+    readArray(arr, 5);
+    printArray(arr, 5);
+}</pre>
+<div class="out">Enter 5 elements: 10 20 30 40 50<br>Elements: 10 20 30 40 50</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">9</span>
+    <p>Write a program to find area of circle using function</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+float areaCircle(float r)
+{
+    return 3.14 * r * r;
+}
+void main()
+{
+    float radius;
+    printf("Enter radius: ");
+    scanf("%f", &amp;radius);
+    printf("Area = %.2f", areaCircle(radius));
+}</pre>
+<div class="out">Enter radius: 5<br>Area = 78.50</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">10</span>
+    <p>Write a program to find if entered number is positive or negative using function</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void checkSign(int n)
+{
+    if(n &gt; 0)
+        printf("%d is Positive", n);
+    else if(n &lt; 0)
+        printf("%d is Negative", n);
+    else
+        printf("Number is Zero");
+}
+void main()
+{
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    checkSign(num);
+}</pre>
+<div class="out">Enter a number: -5<br>-5 is Negative</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">11</span>
+    <p>Write a program to multiply and divide two numbers using function</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+int multiply(int a, int b)
+{
+    return a * b;
+}
+float divide(int a, int b)
+{
+    return (float)a / b;
+}
+void main()
+{
+    int a, b;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+    printf("Product = %d\n", multiply(a, b));
+    printf("Division = %.2f", divide(a, b));
+}</pre>
+<div class="out">Enter two numbers: 10 3<br>Product = 30<br>Division = 3.33</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">12</span>
+    <p>Write a program to calculate area of rectangle using function</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+int areaRect(int l, int b)
+{
+    return l * b;
+}
+void main()
+{
+    int len, br;
+    printf("Enter length and breadth: ");
+    scanf("%d %d", &amp;len, &amp;br);
+    printf("Area = %d", areaRect(len, br));
+}</pre>
+<div class="out">Enter length and breadth: 5 3<br>Area = 15</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#ffd93d1a;color:#ffd93d">13</span>
+    <p>Write Difference between call by value and call by reference (ANY 4 Points)</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><table><tr><th>Call by Value</th><th>Call by Reference</th></tr>
+<tr><td>Copy of value is passed</td><td>Address of variable is passed</td></tr>
+<tr><td>Changes don't affect original</td><td>Changes affect the original variable</td></tr>
+<tr><td>Uses normal variables</td><td>Uses pointer variables</td></tr>
+<tr><td>Slower (copies data)</td><td>Faster (no copy needed)</td></tr>
+<tr><td>Safe, no side effects</td><td>Must be careful with modifications</td></tr></table>
+<pre>// Call by Value          // Call by Reference
+void swap(int a,int b)    void swap(int *a,int *b)
+{                         {
+  int t = a;                int t = *a;
+  a = b;                    *a = *b;
+  b = t;                    *b = t;
+}                         }
+// Does NOT swap          // Actually swaps</pre></div></div></div></section><section class="us unit-sec" id="co5">
+  <div class="uh"><div class="ui" style="background:#4ecdc422;color:#4ecdc4">5</div>
+  <h2>CO5 – Arrays & Strings</h2><span class="qc">15 Questions</span></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">1</span>
+    <p>Write a 'C' program to find sum and average of 'N' numbers using arrays</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int n, i, sum = 0;
+    float avg;
+    printf("Enter N: ");
+    scanf("%d", &amp;n);
+    int arr[n];
+    printf("Enter %d numbers:\n", n);
+    for(i = 0; i &lt; n; i++)
+    {
+        scanf("%d", &amp;arr[i]);
+        sum += arr[i];
+    }
+    avg = (float)sum / n;
+    printf("Sum = %d\nAverage = %.2f", sum, avg);
+}</pre>
+<div class="out">Enter N: 5<br>Enter 5 numbers: 10 20 30 40 50<br>Sum = 150<br>Average = 30.00</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">2</span>
+    <p>Write program to search an element from an array of 5 elements</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[5], key, i, found = 0;
+    printf("Enter 5 elements: ");
+    for(i = 0; i &lt; 5; i++)
+        scanf("%d", &amp;arr[i]);
+    printf("Enter element to search: ");
+    scanf("%d", &amp;key);
+    for(i = 0; i &lt; 5; i++)
+    {
+        if(arr[i] == key)
+        {
+            printf("Found at position %d", i+1);
+            found = 1;
+            break;
+        }
+    }
+    if(!found)
+        printf("Element not found");
+}</pre>
+<div class="out">Enter 5 elements: 10 20 30 40 50<br>Enter element to search: 30<br>Found at position 3</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">3</span>
+    <p>Write program to sort the user input 5 numbers in Ascending order using array.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[5], i, j, temp;
+    printf("Enter 5 numbers: ");
+    for(i = 0; i &lt; 5; i++)
+        scanf("%d", &amp;arr[i]);
+    // Bubble Sort
+    for(i = 0; i &lt; 4; i++)
+    {
+        for(j = 0; j &lt; 4-i; j++)
+        {
+            if(arr[j] &gt; arr[j+1])
+            {
+                temp = arr[j];
+                arr[j] = arr[j+1];
+                arr[j+1] = temp;
+            }
+        }
+    }
+    printf("Ascending order: ");
+    for(i = 0; i &lt; 5; i++)
+        printf("%d ", arr[i]);
+}</pre>
+<div class="out">Enter 5 numbers: 50 20 40 10 30<br>Ascending order: 10 20 30 40 50</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">4</span>
+    <p>Write a program to find determinant of 2*2 order matrix with output</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Determinant of 2×2 matrix:</strong> |A| = (a[0][0] × a[1][1]) - (a[0][1] × a[1][0])</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a[2][2], det, i, j;
+    printf("Enter 4 elements of 2x2 matrix:\n");
+    for(i = 0; i &lt; 2; i++)
+        for(j = 0; j &lt; 2; j++)
+            scanf("%d", &amp;a[i][j]);
+    det = (a[0][0]*a[1][1]) - (a[0][1]*a[1][0]);
+    printf("Determinant = %d", det);
+}</pre>
+<div class="out">Enter 4 elements of 2x2 matrix:<br>1 2<br>3 4<br>Determinant = -2</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">5</span>
+    <p>Write program to sort the user input 5 numbers in Descending order using array.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[5], i, j, temp;
+    printf("Enter 5 numbers: ");
+    for(i = 0; i &lt; 5; i++)
+        scanf("%d", &amp;arr[i]);
+    for(i = 0; i &lt; 4; i++)
+        for(j = 0; j &lt; 4-i; j++)
+            if(arr[j] &lt; arr[j+1])  // Change &gt; to &lt; for descending
+            {
+                temp = arr[j];
+                arr[j] = arr[j+1];
+                arr[j+1] = temp;
+            }
+    printf("Descending: ");
+    for(i = 0; i &lt; 5; i++)
+        printf("%d ", arr[i]);
+}</pre>
+<div class="out">Enter 5 numbers: 10 50 30 20 40<br>Descending: 50 40 30 20 10</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">6</span>
+    <p>Write a program to scan 10 numbers and display square of odd numbers only.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[10], i;
+    printf("Enter 10 numbers:\n");
+    for(i = 0; i &lt; 10; i++)
+        scanf("%d", &amp;arr[i]);
+    printf("Square of odd numbers:\n");
+    for(i = 0; i &lt; 10; i++)
+        if(arr[i] % 2 != 0)
+            printf("%d² = %d\n", arr[i], arr[i]*arr[i]);
+}</pre>
+<div class="out">Square of odd numbers:<br>3² = 9<br>5² = 25<br>7² = 49</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">7</span>
+    <p>Write a program to scan 10 numbers and display Sum of odd numbers only.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[10], i, sum = 0;
+    printf("Enter 10 numbers:\n");
+    for(i = 0; i &lt; 10; i++)
+        scanf("%d", &amp;arr[i]);
+    for(i = 0; i &lt; 10; i++)
+        if(arr[i] % 2 != 0)
+            sum += arr[i];
+    printf("Sum of odd numbers = %d", sum);
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">8</span>
+    <p>Write a 'C' program to add all elements of (3*3) order matrix with output</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a[3][3], i, j, sum = 0;
+    printf("Enter 3x3 matrix elements:\n");
+    for(i = 0; i &lt; 3; i++)
+        for(j = 0; j &lt; 3; j++)
+            scanf("%d", &amp;a[i][j]);
+    for(i = 0; i &lt; 3; i++)
+        for(j = 0; j &lt; 3; j++)
+            sum += a[i][j];
+    printf("Sum of all elements = %d", sum);
+}</pre>
+<div class="out">Enter 3x3 matrix elements:<br>1 2 3<br>4 5 6<br>7 8 9<br>Sum of all elements = 45</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">9</span>
+    <p>Write a C program for the transpose of a 3*3 order matrix with output</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Transpose:</strong> Rows become columns and columns become rows.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a[3][3], i, j;
+    printf("Enter 3x3 matrix:\n");
+    for(i = 0; i &lt; 3; i++)
+        for(j = 0; j &lt; 3; j++)
+            scanf("%d", &amp;a[i][j]);
+    printf("Transpose:\n");
+    for(i = 0; i &lt; 3; i++)
+    {
+        for(j = 0; j &lt; 3; j++)
+            printf("%d ", a[j][i]);  // swap i,j
+        printf("\n");
+    }
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">10</span>
+    <p>Write a program to scan 10 numbers and display cube of even numbers only.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[10], i;
+    printf("Enter 10 numbers:\n");
+    for(i = 0; i &lt; 10; i++)
+        scanf("%d", &amp;arr[i]);
+    printf("Cube of even numbers:\n");
+    for(i = 0; i &lt; 10; i++)
+        if(arr[i] % 2 == 0)
+            printf("%d³ = %d\n", arr[i], arr[i]*arr[i]*arr[i]);
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">11</span>
+    <p>Write program to reverse a string and find frequency of character in a string</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>// Reverse a string
+#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+void main()
+{
+    char str[100], rev[100];
+    int i, len;
+    printf("Enter string: ");
+    fgets(str, sizeof(str), stdin);
+    len = strlen(str);
+    for(i = 0; i &lt; len; i++)
+        rev[i] = str[len-1-i];
+    rev[len] = '\0';
+    printf("Reversed: %s\n", rev);
+
+    // Frequency of a character
+    char ch;
+    int count = 0;
+    printf("Enter character to find: ");
+    scanf("%c", &amp;ch);
+    for(i = 0; i &lt; len; i++)
+        if(str[i] == ch)
+            count++;
+    printf("Frequency of '%c' = %d", ch, count);
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">12</span>
+    <p>Write program to find number of vowels, consonants, digits and white spaces.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    char str[100];
+    int v=0, c=0, d=0, w=0, i=0;
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin);
+    while(str[i] != '\0')
+    {
+        if(str[i]=='a'||str[i]=='e'||str[i]=='i'||
+           str[i]=='o'||str[i]=='u'||str[i]=='A'||
+           str[i]=='E'||str[i]=='I'||str[i]=='O'||
+           str[i]=='U')
+            v++;
+        else if((str[i]&gt;='a'&amp;&amp;str[i]&lt;='z')||
+                (str[i]&gt;='A'&amp;&amp;str[i]&lt;='Z'))
+            c++;
+        else if(str[i]&gt;='0'&amp;&amp;str[i]&lt;='9')
+            d++;
+        else if(str[i]==' ')
+            w++;
+        i++;
+    }
+    printf("Vowels: %d\nConsonants: %d\n", v, c);
+    printf("Digits: %d\nSpaces: %d", d, w);
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">13</span>
+    <p>Illustrate string functions: string copy, string compare, string lower, string upper</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+void main()
+{
+    char s1[50] = "Hello", s2[50];
+
+    // strcpy - copies s1 into s2
+    strcpy(s2, s1);
+    printf("strcpy: %s\n", s2);  // Hello
+
+    // strcmp - compares two strings
+    int r = strcmp(s1, s2);
+    printf("strcmp: %d\n", r);   // 0 (equal)
+
+    // strlwr - converts to lowercase
+    printf("strlwr: %s\n", strlwr(s1));  // hello
+
+    // strupr - converts to uppercase
+    printf("strupr: %s\n", strupr(s2));  // HELLO
+}</pre>
+<table><tr><th>Function</th><th>Syntax</th><th>Use</th></tr>
+<tr><td>strcpy()</td><td>strcpy(dest, src)</td><td>Copies src to dest</td></tr>
+<tr><td>strcmp()</td><td>strcmp(s1, s2)</td><td>Returns 0 if equal</td></tr>
+<tr><td>strlwr()</td><td>strlwr(str)</td><td>Converts to lowercase</td></tr>
+<tr><td>strupr()</td><td>strupr(str)</td><td>Converts to uppercase</td></tr></table></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">14</span>
+    <p>Illustrate string functions: string compare, string length, string lower, string copy</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+void main()
+{
+    char s1[50] = "Program", s2[50];
+    printf("strlen: %lu\n", strlen(s1));   // 7
+    strcpy(s2, s1);
+    printf("strcpy: %s\n", s2);            // Program
+    printf("strcmp: %d\n", strcmp(s1,s2));   // 0
+    printf("strlwr: %s\n", strlwr(s1));    // program
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#4ecdc41a;color:#4ecdc4">15</span>
+    <p>Define String. Write syntax of string declaration</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>String:</strong> A sequence of characters terminated by a null character ('\0'). In C, strings are arrays of characters.</div>
+<p><strong>Syntax:</strong></p>
+<pre>char string_name[size];
+
+// Examples:
+char name[20];
+char city[] = "Mumbai";
+char greeting[50] = "Hello World";
+char ch[] = {'H','i','\0'};</pre>
+<div class="note">The null character '\0' marks the end of the string. Array size should be at least string length + 1.</div></div></div></div></section><section class="us unit-sec" id="co6">
+  <div class="uh"><div class="ui" style="background:#a78bfa22;color:#a78bfa">6</div>
+  <h2>CO6 – Pointers & Structures</h2><span class="qc">17 Questions</span></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">1</span>
+    <p>Distinguish between array and structure based on any 4 parameters</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><table><tr><th>Parameter</th><th>Array</th><th>Structure</th></tr>
+<tr><td>Data Type</td><td>Stores same data type elements</td><td>Stores different data type elements</td></tr>
+<tr><td>Keyword</td><td>No keyword needed</td><td>Uses 'struct' keyword</td></tr>
+<tr><td>Access</td><td>Accessed using index (arr[0])</td><td>Accessed using dot operator (s.name)</td></tr>
+<tr><td>Declaration</td><td>int arr[5];</td><td>struct student s;</td></tr>
+<tr><td>Memory</td><td>Contiguous same-size blocks</td><td>Contiguous different-size blocks</td></tr></table></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">2</span>
+    <p>Define array</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Array</strong> is a collection of elements of the <strong>same data type</strong> stored in contiguous memory locations. It allows storing multiple values under a single variable name, accessed using an index.</div>
+<p><strong>Syntax:</strong> <code>datatype array_name[size];</code></p>
+<pre>int marks[5] = {90, 85, 78, 92, 88};</pre>
+<div class="note">Array index starts from 0. First element: marks[0], Last element: marks[4]</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">3</span>
+    <p>Define structure</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Structure</strong> is a user-defined data type that groups <strong>different data types</strong> under a single name. It is declared using the <code>struct</code> keyword.</div>
+<pre>struct Student
+{
+    char name[50];
+    int roll_no;
+    float marks;
+};
+struct Student s1 = {"Daksh", 1, 95.5};</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">4</span>
+    <p>Write syntax for accessing data members of a Structure</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>Syntax:</strong> <code>structure_variable.member_name</code></p>
+<pre>struct Student
+{
+    char name[50];
+    int roll;
+};
+void main()
+{
+    struct Student s;
+    // Accessing using dot operator
+    strcpy(s.name, "Daksh");
+    s.roll = 101;
+    printf("Name: %s\n", s.name);
+    printf("Roll: %d", s.roll);
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">5</span>
+    <p>Explain reference operator and dereference operator w.r.t. pointer with example program</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Reference operator (&amp;):</strong> Returns the memory address of a variable.</div>
+<div class="def"><strong>Dereference operator (*):</strong> Accesses the value stored at a memory address.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 10;
+    int *ptr;
+    ptr = &amp;a;       // &amp; gives address of a
+    printf("Address of a = %p\n", &amp;a);
+    printf("Value of ptr = %p\n", ptr);
+    printf("Value at ptr = %d\n", *ptr);  // * gives value
+}</pre>
+<div class="out">Address of a = 0x7ffd5c<br>Value of ptr = 0x7ffd5c<br>Value at ptr = 10</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">6</span>
+    <p>Write a program to multiply and divide two numbers using pointers.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a, b;
+    int *p1, *p2;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+    p1 = &amp;a;
+    p2 = &amp;b;
+    printf("Product = %d\n", (*p1) * (*p2));
+    printf("Division = %.2f", (float)(*p1) / (*p2));
+}</pre>
+<div class="out">Enter two numbers: 10 3<br>Product = 30<br>Division = 3.33</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">7</span>
+    <p>Write a program to store and display name, matches played and goals scored by a hockey player using structure</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+struct Player
+{
+    char name[50];
+    int matches;
+    int goals;
+};
+void main()
+{
+    struct Player p;
+    printf("Enter name: ");
+    fgets(p.name, sizeof(p.name), stdin);
+    printf("Enter matches played: ");
+    scanf("%d", &amp;p.matches);
+    printf("Enter goals scored: ");
+    scanf("%d", &amp;p.goals);
+    printf("\n--- Player Details ---\n");
+    printf("Name: %s\n", p.name);
+    printf("Matches: %d\n", p.matches);
+    printf("Goals: %d\n", p.goals);
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">8</span>
+    <p>Write a program to create structure Customer and read & display: Custname, Custcontact, Custcity.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+struct Customer
+{
+    char name[50];
+    long contact;
+    char city[30];
+};
+void main()
+{
+    struct Customer c;
+    printf("Enter name: "); fgets(c.name, sizeof(c.name), stdin);
+    printf("Enter contact: "); scanf("%ld", &amp;c.contact);
+    getchar();
+    printf("Enter city: "); fgets(c.city, sizeof(c.city), stdin);
+    printf("\n--- Customer Details ---\n");
+    printf("Name: %s\nContact: %ld\nCity: %s",
+           c.name, c.contact, c.city);
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">9</span>
+    <p>Write a program to create structure Bank account and read & display: Accountno, AccountHolder, Accountbalance</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+struct BankAccount
+{
+    int accNo;
+    char holder[50];
+    float balance;
+};
+void main()
+{
+    struct BankAccount b;
+    printf("Enter Account No: "); scanf("%d", &amp;b.accNo);
+    getchar();
+    printf("Enter Holder Name: "); fgets(b.holder, sizeof(b.holder), stdin);
+    printf("Enter Balance: "); scanf("%f", &amp;b.balance);
+    printf("\n--- Account Details ---\n");
+    printf("Acc No: %d\nHolder: %s\nBalance: %.2f",
+           b.accNo, b.holder, b.balance);
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">10</span>
+    <p>Create structure Employee with Ename, EID, Esalary. Scan data for 3 employees and print (array of structure)</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+struct Employee
+{
+    char name[50];
+    int id;
+    float salary;
+};
+void main()
+{
+    struct Employee emp[3];
+    int i;
+    for(i = 0; i &lt; 3; i++)
+    {
+        printf("\nEmployee %d:\n", i+1);
+        printf("Enter Name: "); scanf("%s", emp[i].name);
+        printf("Enter ID: "); scanf("%d", &amp;emp[i].id);
+        printf("Enter Salary: "); scanf("%f", &amp;emp[i].salary);
+    }
+    printf("\n--- Employee Details ---\n");
+    for(i = 0; i &lt; 3; i++)
+        printf("Name: %s | ID: %d | Salary: %.2f\n",
+               emp[i].name, emp[i].id, emp[i].salary);
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">11</span>
+    <p>Explain nested structure and array of structure with syntax and example</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><p><strong>Nested Structure:</strong> A structure within another structure.</p>
+<pre>struct Date { int day, month, year; };
+struct Student
+{
+    char name[50];
+    struct Date dob;  // Nested structure
+};
+void main()
+{
+    struct Student s = {"Daksh", {15, 5, 2005}};
+    printf("Name: %s\n", s.name);
+    printf("DOB: %d/%d/%d", s.dob.day, s.dob.month, s.dob.year);
+}</pre>
+<p><strong>Array of Structure:</strong> Multiple structure variables stored as an array.</p>
+<pre>struct Student arr[5];  // Array of 5 students
+for(int i=0; i&lt;5; i++)
+    scanf("%s %d", arr[i].name, &amp;arr[i].roll);</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">12</span>
+    <p>Define Pointer. Write syntax for pointer declaration</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><div class="def"><strong>Pointer</strong> is a variable that stores the <strong>memory address</strong> of another variable.</div>
+<p><strong>Syntax:</strong> <code>datatype *pointer_name;</code></p>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a = 10;
+    int *ptr = &amp;a;  // ptr stores address of a
+    printf("Value of a = %d\n", a);
+    printf("Address of a = %p\n", &amp;a);
+    printf("Value of ptr = %p\n", ptr);
+    printf("Value at ptr = %d\n", *ptr);
+}</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">13</span>
+    <p>Write use of * and & operator in pointer</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><table><tr><th>Operator</th><th>Name</th><th>Use</th></tr>
+<tr><td>&amp;</td><td>Address-of (Reference)</td><td>Returns the memory address of a variable</td></tr>
+<tr><td>*</td><td>Dereference</td><td>Accesses value stored at the address</td></tr></table>
+<pre>int a = 25;
+int *ptr = &amp;a;   // &amp;a gives address of a
+printf("%d", *ptr);  // *ptr gives value at address = 25</pre></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">14</span>
+    <p>Write a program to add and subtract two numbers using pointers</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a, b, sum, diff;
+    int *p1, *p2;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+    p1 = &amp;a;
+    p2 = &amp;b;
+    sum = *p1 + *p2;
+    diff = *p1 - *p2;
+    printf("Sum = %d\n", sum);
+    printf("Difference = %d", diff);
+}</pre>
+<div class="out">Enter two numbers: 25 10<br>Sum = 35<br>Difference = 15</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">15</span>
+    <p>Write a program to swap 2 numbers using call by reference</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void swap(int *a, int *b)
+{
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+}
+void main()
+{
+    int x = 10, y = 20;
+    printf("Before: x=%d, y=%d\n", x, y);
+    swap(&amp;x, &amp;y);
+    printf("After:  x=%d, y=%d\n", x, y);
+}</pre>
+<div class="out">Before: x=10, y=20<br>After:  x=20, y=10</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">16</span>
+    <p>Write a program to find the maximum number between two numbers using a pointer.</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a, b, *p1, *p2;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+    p1 = &amp;a;
+    p2 = &amp;b;
+    if(*p1 &gt; *p2)
+        printf("Maximum = %d", *p1);
+    else
+        printf("Maximum = %d", *p2);
+}</pre>
+<div class="out">Enter two numbers: 15 25<br>Maximum = 25</div></div></div></div><div class="qa"><div class="qq">
+    <span class="qn" style="background:#a78bfa1a;color:#a78bfa">17</span>
+    <p>Difference between structure and union (ANY 4 Points)</p><span class="qt">+</span></div>
+    <div class="qans"><div class="qai"><h4>Answer <span class="marks">8 MARKS</span></h4><table><tr><th>Structure</th><th>Union</th></tr>
+<tr><td>Uses <code>struct</code> keyword</td><td>Uses <code>union</code> keyword</td></tr>
+<tr><td>Each member has own memory</td><td>All members share same memory</td></tr>
+<tr><td>Size = sum of all members</td><td>Size = size of largest member</td></tr>
+<tr><td>All members can be accessed at once</td><td>Only one member accessible at a time</td></tr>
+<tr><td>More memory required</td><td>Less memory required</td></tr></table></div></div></div></section><section class="us" id="codes" style="display:none"><div class="uh"><div class="ui" style="background:rgba(0,212,170,.15);color:#00d4aa">💻</div><h2>Code Bank – All Programs</h2></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">1</span>
+      <p>Print the pattern using nested for loop: 12345 / 1234 / 123 / 12 / 1 <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int i, j;
+    for(i = 5; i &gt;= 1; i--)
+    {
+        for(j = 1; j &lt;= i; j++)
+        {
+            printf("%d", j);
+        }
+        printf("\n");
+    }
+}</pre>
+<div class="out">12345<br>1234<br>123<br>12<br>1</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">2</span>
+      <p>Write 'C' Program to print square root of an entered number <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><pre>#include &lt;stdio.h&gt;
+#include &lt;math.h&gt;
+void main()
+{
+    float num, result;
+    printf("Enter a number: ");
+    scanf("%f", &amp;num);
+    result = sqrt(num);
+    printf("Square root of %.2f = %.2f", num, result);
+}</pre>
+<div class="out">Enter a number: 25<br>Square root of 25.00 = 5.00</div>
+<div class="note">Include &lt;math.h&gt; header file to use sqrt() function.</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">3</span>
+      <p>Write a 'C' program to check if user entered number is prime or not <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><div class="def"><strong>Prime Number:</strong> A number greater than 1 that has no divisors other than 1 and itself.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, i, flag = 0;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    for(i = 2; i &lt;= num/2; i++)
+    {
+        if(num % i == 0)
+        {
+            flag = 1;
+            break;
+        }
+    }
+    if(flag == 0 &amp;&amp; num &gt; 1)
+        printf("%d is a Prime number", num);
+    else
+        printf("%d is not a Prime number", num);
+}</pre>
+<div class="out">Enter a number: 7<br>7 is a Prime number</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">4</span>
+      <p>Write a program to check whether entered number is Armstrong or not <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><div class="def"><strong>Armstrong Number:</strong> A number where sum of cubes of its digits equals the number itself. (e.g., 153 = 1³ + 5³ + 3³)</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, temp, r, sum = 0;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    temp = num;
+    while(num != 0)
+    {
+        r = num % 10;
+        sum = sum + (r * r * r);
+        num = num / 10;
+    }
+    if(sum == temp)
+        printf("%d is an Armstrong number", temp);
+    else
+        printf("%d is not an Armstrong number", temp);
+}</pre>
+<div class="out">Enter a number: 153<br>153 is an Armstrong number</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">5</span>
+      <p>Write a program to check whether entered number is strong or not <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><div class="def"><strong>Strong Number:</strong> A number where sum of factorials of its digits equals the number. (e.g., 145 = 1! + 4! + 5! = 1+24+120 = 145)</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, temp, r, sum = 0, i;
+    long fact;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    temp = num;
+    while(num != 0)
+    {
+        r = num % 10;
+        fact = 1;
+        for(i = 1; i &lt;= r; i++)
+            fact = fact * i;
+        sum = sum + fact;
+        num = num / 10;
+    }
+    if(sum == temp)
+        printf("%d is a Strong number", temp);
+    else
+        printf("%d is not a Strong number", temp);
+}</pre>
+<div class="out">Enter a number: 145<br>145 is a Strong number</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">6</span>
+      <p>Explain nested loop with example program. <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><div class="def"><strong>Nested loop</strong> is a loop inside another loop. The inner loop completes all iterations for each iteration of the outer loop.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int i, j;
+    for(i = 1; i &lt;= 3; i++)
+    {
+        for(j = 1; j &lt;= 3; j++)
+        {
+            printf("%d ", j);
+        }
+        printf("\n");
+    }
+}</pre>
+<div class="out">1 2 3<br>1 2 3<br>1 2 3</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">7</span>
+      <p>Print the pattern using nested for loop: 1 / 22 / 333 / 4444 / 55555 <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int i, j;
+    for(i = 1; i &lt;= 5; i++)
+    {
+        for(j = 1; j &lt;= i; j++)
+        {
+            printf("%d", i);
+        }
+        printf("\n");
+    }
+}</pre>
+<div class="out">1<br>22<br>333<br>4444<br>55555</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">8</span>
+      <p>Write a 'C' program to find greatest of three numbers <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a, b, c;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &amp;a, &amp;b, &amp;c);
+    if(a &gt; b &amp;&amp; a &gt; c)
+        printf("%d is greatest", a);
+    else if(b &gt; a &amp;&amp; b &gt; c)
+        printf("%d is greatest", b);
+    else
+        printf("%d is greatest", c);
+}</pre>
+<div class="out">Enter three numbers: 10 25 15<br>25 is greatest</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">9</span>
+      <p>Write a program using else if ladder to award grade according to student total marks <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int marks;
+    printf("Enter total marks: ");
+    scanf("%d", &amp;marks);
+    if(marks &gt; 100)
+        printf("Invalid input");
+    else if(marks &gt;= 70)
+        printf("Distinction");
+    else if(marks &gt;= 60)
+        printf("First Class");
+    else if(marks &gt;= 50)
+        printf("Second Class");
+    else if(marks &gt;= 40)
+        printf("Pass Class");
+    else
+        printf("Fail");
+}</pre>
+<div class="out">Enter total marks: 75<br>Distinction</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">10</span>
+      <p>Write a 'C' program to check if the year entered is leap year or not <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><div class="def"><strong>Leap Year:</strong> Divisible by 4, but not by 100 — unless also divisible by 400.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int year;
+    printf("Enter a year: ");
+    scanf("%d", &amp;year);
+    if((year%4==0 &amp;&amp; year%100!=0) || year%400==0)
+        printf("%d is a Leap Year", year);
+    else
+        printf("%d is not a Leap Year", year);
+}</pre>
+<div class="out">Enter a year: 2024<br>2024 is a Leap Year</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">11</span>
+      <p>Write a program to check whether entered number is palindrome or not <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><div class="def"><strong>Palindrome:</strong> A number that remains the same when its digits are reversed. (e.g., 121, 1331)</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, temp, r, sum = 0;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    temp = num;
+    while(num != 0)
+    {
+        r = num % 10;
+        sum = sum * 10 + r;
+        num = num / 10;
+    }
+    if(sum == temp)
+        printf("%d is a Palindrome", temp);
+    else
+        printf("%d is not a Palindrome", temp);
+}</pre>
+<div class="out">Enter a number: 121<br>121 is a Palindrome</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">12</span>
+      <p>Write 'C' Program to count the number of digits in a given number with output. <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, count = 0;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    while(num != 0)
+    {
+        num = num / 10;
+        count++;
+    }
+    printf("Number of digits = %d", count);
+}</pre>
+<div class="out">Enter a number: 12345<br>Number of digits = 5</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">13</span>
+      <p>Write a program to check whether entered number is perfect number or not. <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><div class="def"><strong>Perfect Number:</strong> A number equal to the sum of its proper divisors (excluding itself). E.g., 6 = 1+2+3</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, i, sum = 0;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    for(i = 1; i &lt; num; i++)
+    {
+        if(num % i == 0)
+            sum = sum + i;
+    }
+    if(sum == num)
+        printf("%d is a Perfect number", num);
+    else
+        printf("%d is not a Perfect number", num);
+}</pre>
+<div class="out">Enter a number: 6<br>6 is a Perfect number</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">14</span>
+      <p>Write a program to display the sum of digits of a user input number using do-while loop with output. <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, sum = 0, r;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    do
+    {
+        r = num % 10;
+        sum = sum + r;
+        num = num / 10;
+    } while(num != 0);
+    printf("Sum of digits = %d", sum);
+}</pre>
+<div class="out">Enter a number: 1234<br>Sum of digits = 10</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">15</span>
+      <p>Write the syntax of switch-case statement. Write a program using switch case to calculate area of circle, triangle and rectangle <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int choice;
+    float a, b, r, area;
+    printf("1. Circle\n2. Triangle\n3. Rectangle\n");
+    printf("Enter choice: ");
+    scanf("%d", &amp;choice);
+    switch(choice)
+    {
+        case 1:
+            printf("Enter radius: ");
+            scanf("%f", &amp;r);
+            area = 3.14 * r * r;
+            printf("Area of Circle = %.2f", area);
+            break;
+        case 2:
+            printf("Enter base and height: ");
+            scanf("%f %f", &amp;a, &amp;b);
+            area = 0.5 * a * b;
+            printf("Area of Triangle = %.2f", area);
+            break;
+        case 3:
+            printf("Enter length and breadth: ");
+            scanf("%f %f", &amp;a, &amp;b);
+            area = a * b;
+            printf("Area of Rectangle = %.2f", area);
+            break;
+        default:
+            printf("Invalid choice");
+    }
+}</pre>
+<div class="out">1. Circle<br>2. Triangle<br>3. Rectangle<br>Enter choice: 1<br>Enter radius: 5<br>Area of Circle = 78.50</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">16</span>
+      <p>Write a program to find factorial of a number <em style="color:#5a5a72;font-size:.75rem">(CO3)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO3</span></h4><div class="def"><strong>Factorial:</strong> n! = 1 × 2 × 3 × ... × n. E.g., 5! = 120</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int num, i;
+    long fact = 1;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    for(i = 1; i &lt;= num; i++)
+        fact = fact * i;
+    printf("Factorial of %d = %ld", num, fact);
+}</pre>
+<div class="out">Enter a number: 5<br>Factorial of 5 = 120</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">17</span>
+      <p>Explain concept of function types: (i) With return value, With arguments (ii) With arguments, no return value <em style="color:#5a5a72;font-size:.75rem">(CO4)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO4</span></h4><p><strong>(i) With return value, With arguments:</strong></p>
+<pre>#include &lt;stdio.h&gt;
+int add(int a, int b)  // takes args, returns value
+{
+    return a + b;
+}
+void main()
+{
+    int result = add(10, 20);
+    printf("Sum = %d", result);
+}</pre>
+<p><strong>(ii) With arguments, No return value:</strong></p>
+<pre>#include &lt;stdio.h&gt;
+void add(int a, int b)  // takes args, no return
+{
+    printf("Sum = %d", a + b);
+}
+void main()
+{
+    add(10, 20);
+}</pre>
+<div class="out">Sum = 30</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">18</span>
+      <p>Explain concept of function types: (i) No return value, No arguments (ii) With arguments, no return value <em style="color:#5a5a72;font-size:.75rem">(CO4)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO4</span></h4><p><strong>(i) No return, No arguments:</strong></p>
+<pre>#include &lt;stdio.h&gt;
+void greet()  // no args, no return
+{
+    printf("Hello World!\n");
+}
+void main()
+{
+    greet();
+}</pre>
+<p><strong>(ii) With arguments, No return:</strong></p>
+<pre>#include &lt;stdio.h&gt;
+void display(int n)  // takes arg, no return
+{
+    printf("Number = %d", n);
+}
+void main()
+{
+    display(25);
+}</pre></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">19</span>
+      <p>Write a program to find factorial of a number using recursion <em style="color:#5a5a72;font-size:.75rem">(CO4)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO4</span></h4><div class="def"><strong>Recursion:</strong> A function that calls itself is called a recursive function.</div>
+<pre>#include &lt;stdio.h&gt;
+int factorial(int n)
+{
+    if(n == 0 || n == 1)
+        return 1;
+    else
+        return n * factorial(n - 1);
+}
+void main()
+{
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    printf("Factorial of %d = %d", num, factorial(num));
+}</pre>
+<div class="out">Enter a number: 5<br>Factorial of 5 = 120</div>
+<p><strong>Working:</strong> factorial(5) = 5 × factorial(4) = 5 × 4 × factorial(3) = ... = 5×4×3×2×1 = 120</p></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">20</span>
+      <p>Write a program to find cube of a number using function <em style="color:#5a5a72;font-size:.75rem">(CO4)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO4</span></h4><pre>#include &lt;stdio.h&gt;
+int cube(int n)
+{
+    return n * n * n;
+}
+void main()
+{
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    printf("Cube of %d = %d", num, cube(num));
+}</pre>
+<div class="out">Enter a number: 4<br>Cube of 4 = 64</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">21</span>
+      <p>Write a program to scan and print the 5 array elements using function <em style="color:#5a5a72;font-size:.75rem">(CO4)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO4</span></h4><pre>#include &lt;stdio.h&gt;
+void readArray(int arr[], int n)
+{
+    int i;
+    printf("Enter %d elements: ", n);
+    for(i = 0; i &lt; n; i++)
+        scanf("%d", &amp;arr[i]);
+}
+void printArray(int arr[], int n)
+{
+    int i;
+    printf("Elements: ");
+    for(i = 0; i &lt; n; i++)
+        printf("%d ", arr[i]);
+}
+void main()
+{
+    int arr[5];
+    readArray(arr, 5);
+    printArray(arr, 5);
+}</pre>
+<div class="out">Enter 5 elements: 10 20 30 40 50<br>Elements: 10 20 30 40 50</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">22</span>
+      <p>Write a program to find area of circle using function <em style="color:#5a5a72;font-size:.75rem">(CO4)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO4</span></h4><pre>#include &lt;stdio.h&gt;
+float areaCircle(float r)
+{
+    return 3.14 * r * r;
+}
+void main()
+{
+    float radius;
+    printf("Enter radius: ");
+    scanf("%f", &amp;radius);
+    printf("Area = %.2f", areaCircle(radius));
+}</pre>
+<div class="out">Enter radius: 5<br>Area = 78.50</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">23</span>
+      <p>Write a program to find if entered number is positive or negative using function <em style="color:#5a5a72;font-size:.75rem">(CO4)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO4</span></h4><pre>#include &lt;stdio.h&gt;
+void checkSign(int n)
+{
+    if(n &gt; 0)
+        printf("%d is Positive", n);
+    else if(n &lt; 0)
+        printf("%d is Negative", n);
+    else
+        printf("Number is Zero");
+}
+void main()
+{
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &amp;num);
+    checkSign(num);
+}</pre>
+<div class="out">Enter a number: -5<br>-5 is Negative</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">24</span>
+      <p>Write a program to multiply and divide two numbers using function <em style="color:#5a5a72;font-size:.75rem">(CO4)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO4</span></h4><pre>#include &lt;stdio.h&gt;
+int multiply(int a, int b)
+{
+    return a * b;
+}
+float divide(int a, int b)
+{
+    return (float)a / b;
+}
+void main()
+{
+    int a, b;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+    printf("Product = %d\n", multiply(a, b));
+    printf("Division = %.2f", divide(a, b));
+}</pre>
+<div class="out">Enter two numbers: 10 3<br>Product = 30<br>Division = 3.33</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">25</span>
+      <p>Write a program to calculate area of rectangle using function <em style="color:#5a5a72;font-size:.75rem">(CO4)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO4</span></h4><pre>#include &lt;stdio.h&gt;
+int areaRect(int l, int b)
+{
+    return l * b;
+}
+void main()
+{
+    int len, br;
+    printf("Enter length and breadth: ");
+    scanf("%d %d", &amp;len, &amp;br);
+    printf("Area = %d", areaRect(len, br));
+}</pre>
+<div class="out">Enter length and breadth: 5 3<br>Area = 15</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">26</span>
+      <p>Write a 'C' program to find sum and average of 'N' numbers using arrays <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int n, i, sum = 0;
+    float avg;
+    printf("Enter N: ");
+    scanf("%d", &amp;n);
+    int arr[n];
+    printf("Enter %d numbers:\n", n);
+    for(i = 0; i &lt; n; i++)
+    {
+        scanf("%d", &amp;arr[i]);
+        sum += arr[i];
+    }
+    avg = (float)sum / n;
+    printf("Sum = %d\nAverage = %.2f", sum, avg);
+}</pre>
+<div class="out">Enter N: 5<br>Enter 5 numbers: 10 20 30 40 50<br>Sum = 150<br>Average = 30.00</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">27</span>
+      <p>Write program to search an element from an array of 5 elements <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[5], key, i, found = 0;
+    printf("Enter 5 elements: ");
+    for(i = 0; i &lt; 5; i++)
+        scanf("%d", &amp;arr[i]);
+    printf("Enter element to search: ");
+    scanf("%d", &amp;key);
+    for(i = 0; i &lt; 5; i++)
+    {
+        if(arr[i] == key)
+        {
+            printf("Found at position %d", i+1);
+            found = 1;
+            break;
+        }
+    }
+    if(!found)
+        printf("Element not found");
+}</pre>
+<div class="out">Enter 5 elements: 10 20 30 40 50<br>Enter element to search: 30<br>Found at position 3</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">28</span>
+      <p>Write program to sort the user input 5 numbers in Ascending order using array. <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[5], i, j, temp;
+    printf("Enter 5 numbers: ");
+    for(i = 0; i &lt; 5; i++)
+        scanf("%d", &amp;arr[i]);
+    // Bubble Sort
+    for(i = 0; i &lt; 4; i++)
+    {
+        for(j = 0; j &lt; 4-i; j++)
+        {
+            if(arr[j] &gt; arr[j+1])
+            {
+                temp = arr[j];
+                arr[j] = arr[j+1];
+                arr[j+1] = temp;
+            }
+        }
+    }
+    printf("Ascending order: ");
+    for(i = 0; i &lt; 5; i++)
+        printf("%d ", arr[i]);
+}</pre>
+<div class="out">Enter 5 numbers: 50 20 40 10 30<br>Ascending order: 10 20 30 40 50</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">29</span>
+      <p>Write a program to find determinant of 2*2 order matrix with output <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><div class="def"><strong>Determinant of 2×2 matrix:</strong> |A| = (a[0][0] × a[1][1]) - (a[0][1] × a[1][0])</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a[2][2], det, i, j;
+    printf("Enter 4 elements of 2x2 matrix:\n");
+    for(i = 0; i &lt; 2; i++)
+        for(j = 0; j &lt; 2; j++)
+            scanf("%d", &amp;a[i][j]);
+    det = (a[0][0]*a[1][1]) - (a[0][1]*a[1][0]);
+    printf("Determinant = %d", det);
+}</pre>
+<div class="out">Enter 4 elements of 2x2 matrix:<br>1 2<br>3 4<br>Determinant = -2</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">30</span>
+      <p>Write program to sort the user input 5 numbers in Descending order using array. <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[5], i, j, temp;
+    printf("Enter 5 numbers: ");
+    for(i = 0; i &lt; 5; i++)
+        scanf("%d", &amp;arr[i]);
+    for(i = 0; i &lt; 4; i++)
+        for(j = 0; j &lt; 4-i; j++)
+            if(arr[j] &lt; arr[j+1])  // Change &gt; to &lt; for descending
+            {
+                temp = arr[j];
+                arr[j] = arr[j+1];
+                arr[j+1] = temp;
+            }
+    printf("Descending: ");
+    for(i = 0; i &lt; 5; i++)
+        printf("%d ", arr[i]);
+}</pre>
+<div class="out">Enter 5 numbers: 10 50 30 20 40<br>Descending: 50 40 30 20 10</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">31</span>
+      <p>Write a program to scan 10 numbers and display square of odd numbers only. <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[10], i;
+    printf("Enter 10 numbers:\n");
+    for(i = 0; i &lt; 10; i++)
+        scanf("%d", &amp;arr[i]);
+    printf("Square of odd numbers:\n");
+    for(i = 0; i &lt; 10; i++)
+        if(arr[i] % 2 != 0)
+            printf("%d² = %d\n", arr[i], arr[i]*arr[i]);
+}</pre>
+<div class="out">Square of odd numbers:<br>3² = 9<br>5² = 25<br>7² = 49</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">32</span>
+      <p>Write a program to scan 10 numbers and display Sum of odd numbers only. <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[10], i, sum = 0;
+    printf("Enter 10 numbers:\n");
+    for(i = 0; i &lt; 10; i++)
+        scanf("%d", &amp;arr[i]);
+    for(i = 0; i &lt; 10; i++)
+        if(arr[i] % 2 != 0)
+            sum += arr[i];
+    printf("Sum of odd numbers = %d", sum);
+}</pre></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">33</span>
+      <p>Write a 'C' program to add all elements of (3*3) order matrix with output <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a[3][3], i, j, sum = 0;
+    printf("Enter 3x3 matrix elements:\n");
+    for(i = 0; i &lt; 3; i++)
+        for(j = 0; j &lt; 3; j++)
+            scanf("%d", &amp;a[i][j]);
+    for(i = 0; i &lt; 3; i++)
+        for(j = 0; j &lt; 3; j++)
+            sum += a[i][j];
+    printf("Sum of all elements = %d", sum);
+}</pre>
+<div class="out">Enter 3x3 matrix elements:<br>1 2 3<br>4 5 6<br>7 8 9<br>Sum of all elements = 45</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">34</span>
+      <p>Write a C program for the transpose of a 3*3 order matrix with output <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><div class="def"><strong>Transpose:</strong> Rows become columns and columns become rows.</div>
+<pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a[3][3], i, j;
+    printf("Enter 3x3 matrix:\n");
+    for(i = 0; i &lt; 3; i++)
+        for(j = 0; j &lt; 3; j++)
+            scanf("%d", &amp;a[i][j]);
+    printf("Transpose:\n");
+    for(i = 0; i &lt; 3; i++)
+    {
+        for(j = 0; j &lt; 3; j++)
+            printf("%d ", a[j][i]);  // swap i,j
+        printf("\n");
+    }
+}</pre></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">35</span>
+      <p>Write a program to scan 10 numbers and display cube of even numbers only. <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int arr[10], i;
+    printf("Enter 10 numbers:\n");
+    for(i = 0; i &lt; 10; i++)
+        scanf("%d", &amp;arr[i]);
+    printf("Cube of even numbers:\n");
+    for(i = 0; i &lt; 10; i++)
+        if(arr[i] % 2 == 0)
+            printf("%d³ = %d\n", arr[i], arr[i]*arr[i]*arr[i]);
+}</pre></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">36</span>
+      <p>Write program to reverse a string and find frequency of character in a string <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><pre>// Reverse a string
+#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+void main()
+{
+    char str[100], rev[100];
+    int i, len;
+    printf("Enter string: ");
+    fgets(str, sizeof(str), stdin);
+    len = strlen(str);
+    for(i = 0; i &lt; len; i++)
+        rev[i] = str[len-1-i];
+    rev[len] = '\0';
+    printf("Reversed: %s\n", rev);
+
+    // Frequency of a character
+    char ch;
+    int count = 0;
+    printf("Enter character to find: ");
+    scanf("%c", &amp;ch);
+    for(i = 0; i &lt; len; i++)
+        if(str[i] == ch)
+            count++;
+    printf("Frequency of '%c' = %d", ch, count);
+}</pre></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">37</span>
+      <p>Write program to find number of vowels, consonants, digits and white spaces. <em style="color:#5a5a72;font-size:.75rem">(CO5)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO5</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    char str[100];
+    int v=0, c=0, d=0, w=0, i=0;
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin);
+    while(str[i] != '\0')
+    {
+        if(str[i]=='a'||str[i]=='e'||str[i]=='i'||
+           str[i]=='o'||str[i]=='u'||str[i]=='A'||
+           str[i]=='E'||str[i]=='I'||str[i]=='O'||
+           str[i]=='U')
+            v++;
+        else if((str[i]&gt;='a'&amp;&amp;str[i]&lt;='z')||
+                (str[i]&gt;='A'&amp;&amp;str[i]&lt;='Z'))
+            c++;
+        else if(str[i]&gt;='0'&amp;&amp;str[i]&lt;='9')
+            d++;
+        else if(str[i]==' ')
+            w++;
+        i++;
+    }
+    printf("Vowels: %d\nConsonants: %d\n", v, c);
+    printf("Digits: %d\nSpaces: %d", d, w);
+}</pre></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">38</span>
+      <p>Write a program to multiply and divide two numbers using pointers. <em style="color:#5a5a72;font-size:.75rem">(CO6)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO6</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a, b;
+    int *p1, *p2;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+    p1 = &amp;a;
+    p2 = &amp;b;
+    printf("Product = %d\n", (*p1) * (*p2));
+    printf("Division = %.2f", (float)(*p1) / (*p2));
+}</pre>
+<div class="out">Enter two numbers: 10 3<br>Product = 30<br>Division = 3.33</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">39</span>
+      <p>Write a program to store and display name, matches played and goals scored by a hockey player using structure <em style="color:#5a5a72;font-size:.75rem">(CO6)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO6</span></h4><pre>#include &lt;stdio.h&gt;
+struct Player
+{
+    char name[50];
+    int matches;
+    int goals;
+};
+void main()
+{
+    struct Player p;
+    printf("Enter name: ");
+    fgets(p.name, sizeof(p.name), stdin);
+    printf("Enter matches played: ");
+    scanf("%d", &amp;p.matches);
+    printf("Enter goals scored: ");
+    scanf("%d", &amp;p.goals);
+    printf("\n--- Player Details ---\n");
+    printf("Name: %s\n", p.name);
+    printf("Matches: %d\n", p.matches);
+    printf("Goals: %d\n", p.goals);
+}</pre></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">40</span>
+      <p>Write a program to create structure Customer and read & display: Custname, Custcontact, Custcity. <em style="color:#5a5a72;font-size:.75rem">(CO6)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO6</span></h4><pre>#include &lt;stdio.h&gt;
+struct Customer
+{
+    char name[50];
+    long contact;
+    char city[30];
+};
+void main()
+{
+    struct Customer c;
+    printf("Enter name: "); fgets(c.name, sizeof(c.name), stdin);
+    printf("Enter contact: "); scanf("%ld", &amp;c.contact);
+    getchar();
+    printf("Enter city: "); fgets(c.city, sizeof(c.city), stdin);
+    printf("\n--- Customer Details ---\n");
+    printf("Name: %s\nContact: %ld\nCity: %s",
+           c.name, c.contact, c.city);
+}</pre></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">41</span>
+      <p>Write a program to create structure Bank account and read & display: Accountno, AccountHolder, Accountbalance <em style="color:#5a5a72;font-size:.75rem">(CO6)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO6</span></h4><pre>#include &lt;stdio.h&gt;
+struct BankAccount
+{
+    int accNo;
+    char holder[50];
+    float balance;
+};
+void main()
+{
+    struct BankAccount b;
+    printf("Enter Account No: "); scanf("%d", &amp;b.accNo);
+    getchar();
+    printf("Enter Holder Name: "); fgets(b.holder, sizeof(b.holder), stdin);
+    printf("Enter Balance: "); scanf("%f", &amp;b.balance);
+    printf("\n--- Account Details ---\n");
+    printf("Acc No: %d\nHolder: %s\nBalance: %.2f",
+           b.accNo, b.holder, b.balance);
+}</pre></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">42</span>
+      <p>Create structure Employee with Ename, EID, Esalary. Scan data for 3 employees and print (array of structure) <em style="color:#5a5a72;font-size:.75rem">(CO6)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO6</span></h4><pre>#include &lt;stdio.h&gt;
+struct Employee
+{
+    char name[50];
+    int id;
+    float salary;
+};
+void main()
+{
+    struct Employee emp[3];
+    int i;
+    for(i = 0; i &lt; 3; i++)
+    {
+        printf("\nEmployee %d:\n", i+1);
+        printf("Enter Name: "); scanf("%s", emp[i].name);
+        printf("Enter ID: "); scanf("%d", &amp;emp[i].id);
+        printf("Enter Salary: "); scanf("%f", &amp;emp[i].salary);
+    }
+    printf("\n--- Employee Details ---\n");
+    for(i = 0; i &lt; 3; i++)
+        printf("Name: %s | ID: %d | Salary: %.2f\n",
+               emp[i].name, emp[i].id, emp[i].salary);
+}</pre></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">43</span>
+      <p>Write a program to add and subtract two numbers using pointers <em style="color:#5a5a72;font-size:.75rem">(CO6)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO6</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a, b, sum, diff;
+    int *p1, *p2;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+    p1 = &amp;a;
+    p2 = &amp;b;
+    sum = *p1 + *p2;
+    diff = *p1 - *p2;
+    printf("Sum = %d\n", sum);
+    printf("Difference = %d", diff);
+}</pre>
+<div class="out">Enter two numbers: 25 10<br>Sum = 35<br>Difference = 15</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">44</span>
+      <p>Write a program to swap 2 numbers using call by reference <em style="color:#5a5a72;font-size:.75rem">(CO6)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO6</span></h4><pre>#include &lt;stdio.h&gt;
+void swap(int *a, int *b)
+{
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+}
+void main()
+{
+    int x = 10, y = 20;
+    printf("Before: x=%d, y=%d\n", x, y);
+    swap(&amp;x, &amp;y);
+    printf("After:  x=%d, y=%d\n", x, y);
+}</pre>
+<div class="out">Before: x=10, y=20<br>After:  x=20, y=10</div></div></div></div><div class="qa"><div class="qq">
+      <span class="qn" style="background:#00d4aa1a;color:#00d4aa">45</span>
+      <p>Write a program to find the maximum number between two numbers using a pointer. <em style="color:#5a5a72;font-size:.75rem">(CO6)</em></p><span class="qt">+</span></div>
+      <div class="qans"><div class="qai"><h4>Program <span class="marks">CO6</span></h4><pre>#include &lt;stdio.h&gt;
+void main()
+{
+    int a, b, *p1, *p2;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+    p1 = &amp;a;
+    p2 = &amp;b;
+    if(*p1 &gt; *p2)
+        printf("Maximum = %d", *p1);
+    else
+        printf("Maximum = %d", *p2);
+}</pre>
+<div class="out">Enter two numbers: 15 25<br>Maximum = 25</div></div></div></div><div class="uh" style="margin-top:2rem"><div class="ui" style="background:rgba(255,107,157,.15);color:#ff6b9d">📝</div><h2>Practical Programs (PRC_PRACT)</h2><span class="qc">46 Programs</span></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">1</span>
+  <p>WAP to check leap year using conditional operator <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int y;
+    printf("Enter year: ");
+    scanf("%d",&amp;y);
+    (y%4==0 &amp;&amp; y%100!=0)||y%400==0 ? printf("%d is Leap Year",y) : printf("%d is Not Leap Year",y);
+    return 0;
+}</pre><div class="out">Enter year: 2024<br>2024 is Leap Year</div></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">2</span>
+  <p>WAP to print sum and average of 10 integer array elements <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int arr[10],i,sum=0;
+    printf("Enter 10 numbers:\n");
+    for(i=0;i&lt;10;i++){ scanf("%d",&amp;arr[i]); sum+=arr[i]; }
+    printf("Sum=%d\nAverage=%.2f",sum,(float)sum/10);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">3</span>
+  <p>WAP to calculate sum of max 10 numbers, terminate on negative (break) <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int i,n,sum=0;
+    for(i=0;i&lt;10;i++){
+        printf("Enter number: "); scanf("%d",&amp;n);
+        if(n&lt;0) break;
+        sum+=n;
+    }
+    printf("Sum=%d",sum);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">4</span>
+  <p>WAP to check prime number <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int n,i,flag=0;
+    printf("Enter number: "); scanf("%d",&amp;n);
+    for(i=2;i&lt;=n/2;i++)
+        if(n%i==0){ flag=1; break; }
+    (flag==0 &amp;&amp; n&gt;1)?printf("%d is Prime",n):printf("%d is Not Prime",n);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">5</span>
+  <p>WAP to skip negative numbers using continue statement <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int i,n,sum=0;
+    for(i=0;i&lt;10;i++){
+        printf("Enter number: "); scanf("%d",&amp;n);
+        if(n&lt;0) continue;
+        sum+=n;
+    }
+    printf("Sum=%d",sum);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">6</span>
+  <p>WAP using strcmp and strcpy <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+int main(){
+    char s1[50],s2[50];
+    printf("Enter string 1: "); scanf("%s",s1);
+    printf("Enter string 2: "); scanf("%s",s2);
+    printf("strcmp=%d\n",strcmp(s1,s2));
+    strcpy(s2,s1);
+    printf("After strcpy, s2=%s",s2);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">7</span>
+  <p>WAP using strcat and strlen <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+int main(){
+    char s1[100],s2[50];
+    printf("Enter string 1: "); scanf("%s",s1);
+    printf("Enter string 2: "); scanf("%s",s2);
+    printf("strlen(s1)=%lu\n",strlen(s1));
+    strcat(s1,s2);
+    printf("After strcat: %s",s1);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">8</span>
+  <p>WAP for sum and average using array of pointers <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int arr[10],*ptr[10],i,sum=0;
+    printf("Enter 10 numbers:\n");
+    for(i=0;i&lt;10;i++){ ptr[i]=&amp;arr[i]; scanf("%d",ptr[i]); sum+=*ptr[i]; }
+    printf("Sum=%d\nAverage=%.2f",sum,(float)sum/10);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">9</span>
+  <p>WAP to find maximum of 3 numbers using logical and relational operators <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int a,b,c;
+    printf("Enter 3 numbers: "); scanf("%d%d%d",&amp;a,&amp;b,&amp;c);
+    if(a&gt;b &amp;&amp; a&gt;c) printf("Max=%d",a);
+    else if(b&gt;a &amp;&amp; b&gt;c) printf("Max=%d",b);
+    else printf("Max=%d",c);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">10</span>
+  <p>WAP for player structure passed to function <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+struct Player{ char pname[50]; int age; float battingavg; char gender; };
+void display(struct Player p){
+    printf("Name:%s Age:%d Avg:%.2f Gender:%c",p.pname,p.age,p.battingavg,p.gender);
+}
+int main(){
+    struct Player p;
+    printf("Name: "); scanf("%s",p.pname);
+    printf("Age: "); scanf("%d",&amp;p.age);
+    printf("Avg: "); scanf("%f",&amp;p.battingavg);
+    printf("Gender: "); scanf(" %c",&amp;p.gender);
+    display(p);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">11</span>
+  <p>WAP to find minimum of 3 numbers <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int a,b,c;
+    printf("Enter 3 numbers: "); scanf("%d%d%d",&amp;a,&amp;b,&amp;c);
+    if(a&lt;b &amp;&amp; a&lt;c) printf("Min=%d",a);
+    else if(b&lt;a &amp;&amp; b&lt;c) printf("Min=%d",b);
+    else printf("Min=%d",c);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">12</span>
+  <p>WAP for 3 employee structures - read and print details <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+struct Employee{ int empid,empage; float empsalary; char empgender; char empname[50]; };
+int main(){
+    struct Employee e[3]; int i;
+    for(i=0;i&lt;3;i++){
+        printf("\nEmployee %d:\n",i+1);
+        printf("Name: "); scanf("%s",e[i].empname);
+        printf("ID: "); scanf("%d",&amp;e[i].empid);
+        printf("Age: "); scanf("%d",&amp;e[i].empage);
+        printf("Salary: "); scanf("%f",&amp;e[i].empsalary);
+        printf("Gender(M/F): "); scanf(" %c",&amp;e[i].empgender);
+    }
+    printf("\n--- Employee Details ---\n");
+    for(i=0;i&lt;3;i++)
+        printf("%s | ID:%d | Age:%d | Salary:%.2f | Gender:%c\n",
+            e[i].empname,e[i].empid,e[i].empage,e[i].empsalary,e[i].empgender);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">13</span>
+  <p>WAP for student grade using else-if ladder <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int m;
+    printf("Enter marks: "); scanf("%d",&amp;m);
+    if(m&gt;=90) printf("Grade: A+");
+    else if(m&gt;=80) printf("Grade: A");
+    else if(m&gt;=70) printf("Grade: B+");
+    else if(m&gt;=60) printf("Grade: B");
+    else if(m&gt;=50) printf("Grade: C+");
+    else if(m&gt;=40) printf("Grade: C");
+    else printf("FAIL");
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">14</span>
+  <p>WAP to check strong number <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int n,t,r,sum=0,i; long f;
+    printf("Enter number: "); scanf("%d",&amp;n); t=n;
+    while(n!=0){ r=n%10; f=1;
+        for(i=1;i&lt;=r;i++) f*=i;
+        sum+=f; n/=10;
+    }
+    (sum==t)?printf("%d is Strong",t):printf("%d is Not Strong",t);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">15</span>
+  <p>WAP to print sizeof int, float, double, char <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    printf("int: %lu bytes\n",sizeof(int));
+    printf("float: %lu bytes\n",sizeof(float));
+    printf("double: %lu bytes\n",sizeof(double));
+    printf("char: %lu bytes\n",sizeof(char));
+    return 0;
+}</pre><div class="out">int: 4 bytes<br>float: 4 bytes<br>double: 8 bytes<br>char: 1 bytes</div></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">16</span>
+  <p>WAP to sort array in descending order <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int a[10],i,j,t,n;
+    printf("Enter n: "); scanf("%d",&amp;n);
+    printf("Enter elements: ");
+    for(i=0;i&lt;n;i++) scanf("%d",&amp;a[i]);
+    for(i=0;i&lt;n-1;i++)
+        for(j=0;j&lt;n-1-i;j++)
+            if(a[j]&lt;a[j+1]){ t=a[j]; a[j]=a[j+1]; a[j+1]=t; }
+    printf("Descending: ");
+    for(i=0;i&lt;n;i++) printf("%d ",a[i]);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">17</span>
+  <p>WAP for user-defined function to return square root <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+#include &lt;math.h&gt;
+float mySqrt(float n){ return sqrt(n); }
+int main(){
+    float n;
+    printf("Enter number: "); scanf("%f",&amp;n);
+    printf("Square root = %.2f",mySqrt(n));
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">18</span>
+  <p>WAP using conditional operator for senior citizen check <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int age;
+    printf("Enter age: "); scanf("%d",&amp;age);
+    (age&gt;=60)?printf("Senior Citizen"):printf("Not Senior Citizen");
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">19</span>
+  <p>WAP to find factorial using function <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+long factorial(int n){ long f=1; for(int i=1;i&lt;=n;i++) f*=i; return f; }
+int main(){
+    int n;
+    printf("Enter number: "); scanf("%d",&amp;n);
+    printf("Factorial of %d = %ld",n,factorial(n));
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">20</span>
+  <p>WAP to demonstrate double pointer <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int a=10, *p, **pp;
+    p = &amp;a;
+    pp = &amp;p;
+    printf("Value of a = %d\n",a);
+    printf("Using *p = %d\n",*p);
+    printf("Using **pp = %d\n",**pp);
+    printf("Address of a = %p\n",&amp;a);
+    printf("Value of p = %p\n",p);
+    printf("Value of pp = %p\n",pp);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">21</span>
+  <p>WAP to swap two numbers using pointers <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+void swap(int *a, int *b){ int t=*a; *a=*b; *b=t; }
+int main(){
+    int x=10,y=20;
+    printf("Before: x=%d y=%d\n",x,y);
+    swap(&amp;x,&amp;y);
+    printf("After: x=%d y=%d",x,y);
+    return 0;
+}</pre><div class="out">Before: x=10 y=20<br>After: x=20 y=10</div></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">22</span>
+  <p>WAP for driving licence eligibility using conditional operator <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int age;
+    printf("Enter age: "); scanf("%d",&amp;age);
+    (age&gt;=18)?printf("Eligible for Driving Licence"):printf("Not Eligible");
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">23</span>
+  <p>WAP for voting eligibility using conditional operator <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int age;
+    printf("Enter age: "); scanf("%d",&amp;age);
+    (age&gt;=18)?printf("Eligible for Voting"):printf("Not Eligible for Voting");
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">24</span>
+  <p>WAP for square, cube and square root using 3 user-defined functions <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+#include &lt;math.h&gt;
+int square(int n){ return n*n; }
+int cube(int n){ return n*n*n; }
+float sqroot(int n){ return sqrt(n); }
+int main(){
+    int n;
+    printf("Enter number: "); scanf("%d",&amp;n);
+    printf("Square = %d\nCube = %d\nSqrt = %.2f",square(n),cube(n),sqroot(n));
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">25</span>
+  <p>WAP for area and perimeter of circle using const <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    const float PI=3.14159;
+    float r;
+    printf("Enter radius: "); scanf("%f",&amp;r);
+    printf("Area = %.2f\nPerimeter = %.2f",PI*r*r,2*PI*r);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">26</span>
+  <p>WAP for factorial using recursion <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int fact(int n){ return(n&lt;=1)?1:n*fact(n-1); }
+int main(){
+    int n;
+    printf("Enter number: "); scanf("%d",&amp;n);
+    printf("Factorial = %d",fact(n));
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">27</span>
+  <p>WAP to count digits in a number <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int n,count=0;
+    printf("Enter number: "); scanf("%d",&amp;n);
+    while(n!=0){ n/=10; count++; }
+    printf("Digits = %d",count);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">28</span>
+  <p>WAP for book structure passed to function <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+struct Book{ int isbn,pubyear; float price; char title[50],author[50]; };
+void display(struct Book b){
+    printf("ISBN:%d Title:%s Author:%s Price:%.2f Year:%d",
+        b.isbn,b.title,b.author,b.price,b.pubyear);
+}
+int main(){
+    struct Book b;
+    printf("ISBN: "); scanf("%d",&amp;b.isbn);
+    printf("Title: "); scanf("%s",b.title);
+    printf("Author: "); scanf("%s",b.author);
+    printf("Price: "); scanf("%f",&amp;b.price);
+    printf("Year: "); scanf("%d",&amp;b.pubyear);
+    display(b);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">29</span>
+  <p>WAP to demonstrate call by value and call by reference <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+void byValue(int a,int b){ int t=a;a=b;b=t; printf("Inside byValue: a=%d b=%d\n",a,b); }
+void byRef(int *a,int *b){ int t=*a;*a=*b;*b=t; printf("Inside byRef: a=%d b=%d\n",*a,*b); }
+int main(){
+    int x=10,y=20;
+    byValue(x,y);
+    printf("After byValue: x=%d y=%d\n",x,y);
+    byRef(&amp;x,&amp;y);
+    printf("After byRef: x=%d y=%d",x,y);
+    return 0;
+}</pre><div class="out">Inside byValue: a=20 b=10<br>After byValue: x=10 y=20<br>Inside byRef: a=20 b=10<br>After byRef: x=20 y=10</div></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">30</span>
+  <p>WAP to search element in array of 10 elements <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int a[10],key,i,found=0;
+    printf("Enter 10 elements: ");
+    for(i=0;i&lt;10;i++) scanf("%d",&amp;a[i]);
+    printf("Search for: "); scanf("%d",&amp;key);
+    for(i=0;i&lt;10;i++)
+        if(a[i]==key){ printf("Found at index %d",i); found=1; break; }
+    if(!found) printf("Not found");
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">31</span>
+  <p>WAP to count vowels, consonants, digits in a string <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+int main(){
+    char s[100]; int v=0,c=0,d=0,i;
+    printf("Enter string: "); scanf("%s",s);
+    for(i=0;s[i];i++){
+        char ch=s[i];
+        if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||
+           ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U') v++;
+        else if((ch&gt;='a'&amp;&amp;ch&lt;='z')||(ch&gt;='A'&amp;&amp;ch&lt;='Z')) c++;
+        else if(ch&gt;='0'&amp;&amp;ch&lt;='9') d++;
+    }
+    printf("Vowels:%d Consonants:%d Digits:%d",v,c,d);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">32</span>
+  <p>WAP to check Armstrong number <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int n,t,r,sum=0;
+    printf("Enter number: "); scanf("%d",&amp;n); t=n;
+    while(n!=0){ r=n%10; sum+=r*r*r; n/=10; }
+    (sum==t)?printf("%d is Armstrong",t):printf("%d is Not Armstrong",t);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">33</span>
+  <p>WAP to check neon number <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int n,sq,sum=0;
+    printf("Enter number: "); scanf("%d",&amp;n);
+    sq=n*n;
+    while(sq!=0){ sum+=sq%10; sq/=10; }
+    (sum==n)?printf("%d is Neon",n):printf("%d is Not Neon",n);
+    return 0;
+}</pre><div class="note">Neon number: sum of digits of its square equals the number. E.g., 9: 9²=81, 8+1=9</div></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">34</span>
+  <p>WAP to check perfect number <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int n,i,sum=0;
+    printf("Enter number: "); scanf("%d",&amp;n);
+    for(i=1;i&lt;n;i++) if(n%i==0) sum+=i;
+    (sum==n)?printf("%d is Perfect",n):printf("%d is Not Perfect",n);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">35</span>
+  <p>WAP for sum of digits using do-while <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int n,sum=0;
+    printf("Enter number: "); scanf("%d",&amp;n);
+    do{ sum+=n%10; n/=10; }while(n!=0);
+    printf("Sum of digits = %d",sum);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">36</span>
+  <p>WAP for Mobile structure - array of 5 <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+struct Mobile{ char name[50]; int model_id; float cost; };
+int main(){
+    struct Mobile m[5]; int i;
+    for(i=0;i&lt;5;i++){
+        printf("Mobile %d - Name: ",i+1); scanf("%s",m[i].name);
+        printf("Model ID: "); scanf("%d",&amp;m[i].model_id);
+        printf("Cost: "); scanf("%f",&amp;m[i].cost);
+    }
+    printf("\n--- Mobile Details ---\n");
+    for(i=0;i&lt;5;i++)
+        printf("%s | Model:%d | Cost:%.2f\n",m[i].name,m[i].model_id,m[i].cost);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">37</span>
+  <p>WAP for determinant of 2x2 matrix <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int a[2][2],i,j;
+    printf("Enter 2x2 matrix:\n");
+    for(i=0;i&lt;2;i++) for(j=0;j&lt;2;j++) scanf("%d",&amp;a[i][j]);
+    printf("Determinant = %d",a[0][0]*a[1][1]-a[0][1]*a[1][0]);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">38</span>
+  <p>WAP to add/subtract 3x3 matrices <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int a[3][3],b[3][3],i,j;
+    printf("Enter matrix A (3x3):\n");
+    for(i=0;i&lt;3;i++) for(j=0;j&lt;3;j++) scanf("%d",&amp;a[i][j]);
+    printf("Enter matrix B (3x3):\n");
+    for(i=0;i&lt;3;i++) for(j=0;j&lt;3;j++) scanf("%d",&amp;b[i][j]);
+    printf("Sum:\n");
+    for(i=0;i&lt;3;i++){ for(j=0;j&lt;3;j++) printf("%d ",a[i][j]+b[i][j]); printf("\n"); }
+    printf("Difference:\n");
+    for(i=0;i&lt;3;i++){ for(j=0;j&lt;3;j++) printf("%d ",a[i][j]-b[i][j]); printf("\n"); }
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">39</span>
+  <p>WAP to sort in lexicographical order <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+int main(){
+    char s[5][50],t[50]; int i,j;
+    printf("Enter 5 words:\n");
+    for(i=0;i&lt;5;i++) scanf("%s",s[i]);
+    for(i=0;i&lt;4;i++)
+        for(j=i+1;j&lt;5;j++)
+            if(strcmp(s[i],s[j])&gt;0){ strcpy(t,s[i]); strcpy(s[i],s[j]); strcpy(s[j],t); }
+    printf("Sorted:\n");
+    for(i=0;i&lt;5;i++) printf("%s\n",s[i]);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">40</span>
+  <p>WAP to remove non-alphabets from string <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    char s[100],r[100]; int i,j=0;
+    printf("Enter string: "); scanf("%s",s);
+    for(i=0;s[i];i++)
+        if((s[i]&gt;='a'&amp;&amp;s[i]&lt;='z')||(s[i]&gt;='A'&amp;&amp;s[i]&lt;='Z'))
+            r[j++]=s[i];
+    r[j]='\0';
+    printf("Result: %s",r);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">41</span>
+  <p>WAP to reverse a string <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+int main(){
+    char s[100]; int i,len;
+    printf("Enter string: "); scanf("%s",s);
+    len=strlen(s);
+    printf("Reversed: ");
+    for(i=len-1;i&gt;=0;i--) printf("%c",s[i]);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">42</span>
+  <p>WAP for frequency of character in string <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    char s[100],ch; int i,count=0;
+    printf("Enter string: "); scanf("%s",s);
+    printf("Enter char: "); scanf(" %c",&amp;ch);
+    for(i=0;s[i];i++) if(s[i]==ch) count++;
+    printf("Frequency of '%c' = %d",ch,count);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">43</span>
+  <p>WAP for transpose of 2x2 matrix <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int a[2][2],i,j;
+    printf("Enter 2x2 matrix:\n");
+    for(i=0;i&lt;2;i++) for(j=0;j&lt;2;j++) scanf("%d",&amp;a[i][j]);
+    printf("Transpose:\n");
+    for(i=0;i&lt;2;i++){ for(j=0;j&lt;2;j++) printf("%d ",a[j][i]); printf("\n"); }
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">44</span>
+  <p>WAP for even/odd and positive/negative using switch case <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int n;
+    printf("Enter number: "); scanf("%d",&amp;n);
+    switch(n%2){
+        case 0: printf("%d is Even\n",n); break;
+        default: printf("%d is Odd\n",n);
+    }
+    if(n&gt;0) printf("%d is Positive",n);
+    else if(n&lt;0) printf("%d is Negative",n);
+    else printf("Zero");
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">45</span>
+  <p>WAP to sort 5 numbers in ascending order <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int a[5],i,j,t;
+    printf("Enter 5 numbers: ");
+    for(i=0;i&lt;5;i++) scanf("%d",&amp;a[i]);
+    for(i=0;i&lt;4;i++) for(j=0;j&lt;4-i;j++)
+        if(a[j]&gt;a[j+1]){ t=a[j]; a[j]=a[j+1]; a[j+1]=t; }
+    printf("Ascending: ");
+    for(i=0;i&lt;5;i++) printf("%d ",a[i]);
+    return 0;
+}</pre></div></div></div><div class="qa"><div class="qq">
+  <span class="qn" style="background:#ff6b9d1a;color:#ff6b9d">46</span>
+  <p>WAP for max/min/add/sub/mul/div of two numbers using pointers <em style="color:#5a5a72;font-size:.75rem">(PRACTICAL)</em></p><span class="qt">+</span></div>
+  <div class="qans"><div class="qai"><h4>Program <span class="marks">PRACTICAL</span></h4><pre>#include &lt;stdio.h&gt;
+int main(){
+    int a,b,*p1=&amp;a,*p2=&amp;b;
+    printf("Enter two numbers: "); scanf("%d%d",&amp;a,&amp;b);
+    printf("Max = %d\n",(*p1&gt;*p2)?*p1:*p2);
+    printf("Min = %d\n",(*p1&lt;*p2)?*p1:*p2);
+    printf("Add = %d\n",*p1+*p2);
+    printf("Sub = %d\n",*p1-*p2);
+    printf("Mul = %d\n",(*p1)*(*p2));
+    printf("Div = %.2f",(float)*p1/ *p2);
+    return 0;
+}</pre></div></div></div></section></main>
+<div class="nr">No questions found. Try a different search term.</div>
+<footer>PRC238912 – Shri Bhagubhai Mafatlal Polytechnic – Computer Engineering – Semester II<br>
+<small style="color:#3a3a52">Works completely offline • No internet needed</small></footer>
+<script>document.addEventListener('DOMContentLoaded',()=>{
+document.querySelectorAll('.qq').forEach(q=>{q.addEventListener('click',()=>{q.closest('.qa').classList.toggle('open')})});
+document.querySelectorAll('.nb-btn').forEach(btn=>{btn.addEventListener('click',()=>{
+document.querySelectorAll('.nb-btn').forEach(b=>b.classList.remove('on'));btn.classList.add('on');
+const t=btn.dataset.target;
+if(t==='all'){document.querySelectorAll('.unit-sec').forEach(s=>s.style.display='');document.getElementById('codes').style.display='none';}
+else if(t==='codes'){document.querySelectorAll('.unit-sec').forEach(s=>s.style.display='none');document.getElementById('codes').style.display='';}
+else{document.querySelectorAll('.unit-sec').forEach(s=>s.style.display=s.id===t?'':'none');document.getElementById('codes').style.display='none';}
+document.querySelector('.nr').style.display='none';
+})});
+const sb=document.getElementById('searchBox');
+sb.addEventListener('input',()=>{const q=sb.value.toLowerCase().trim();let any=false;
+document.querySelectorAll('.qa').forEach(c=>{const m=!q||c.textContent.toLowerCase().includes(q);c.style.display=m?'':'none';if(m)any=true});
+document.querySelectorAll('.us').forEach(s=>{const v=s.querySelectorAll('.qa:not([style*="display: none"])');s.style.display=v.length?'':'none'});
+document.querySelector('.nr').style.display=any?'none':'block';
+document.querySelectorAll('.nb-btn').forEach(b=>b.classList.remove('on'));document.querySelector('[data-target="all"]').classList.add('on');
+document.getElementById('codes').style.display='';document.querySelectorAll('.unit-sec').forEach(s=>s.style.display='');
+});
+document.getElementById('expandAll').addEventListener('click',()=>{document.querySelectorAll('.qa').forEach(c=>c.classList.add('open'))});
+document.getElementById('collapseAll').addEventListener('click',()=>{document.querySelectorAll('.qa').forEach(c=>c.classList.remove('open'))});
+});</script></body></html>
